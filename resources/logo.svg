@@ -1,24 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="t">
-  <title id="t">Spell</title>
+  <title id="t">Spell · 日记本与星芒</title>
   <defs>
     <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3137"/><stop offset="1" stop-color="#16181d"/></linearGradient>
-    <radialGradient id="halo" cx="0.68" cy="0.45" r="0.55"><stop offset="0" stop-color="#4cc2ff" stop-opacity=".22"/><stop offset="1" stop-color="#4cc2ff" stop-opacity="0"/></radialGradient>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="lg1-ribbon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ddcff"/><stop offset=".55" stop-color="#4cc2ff"/><stop offset="1" stop-color="#2f80ed"/></linearGradient>
+    <radialGradient id="halo" cx="0.72" cy="0.28" r="0.62"><stop offset="0" stop-color="#4cc2ff" stop-opacity=".24"/><stop offset="1" stop-color="#4cc2ff" stop-opacity="0"/></radialGradient>
+    <filter id="lg1-starglow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="softshadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity=".38"/></filter>
   </defs>
-  <g transform="scale(1)">
-    <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#tile)"/>
-    <rect x="13.5" y="13.5" width="229" height="229" rx="52.5" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="3"/>
-    <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#halo)"/>
-    <g fill="#cfd1d5" fill-opacity=".7"><circle cx="48" cy="40" r="7.5"/><circle cx="72" cy="40" r="7.5"/></g>
-    <circle cx="24" cy="40" r="7.5" fill="#4cc2ff"/>
-    <g fill="#cfd1d5" fill-opacity="0.13"><circle cx="176" cy="84" r="11.36"/><circle cx="112" cy="116" r="11.36"/><circle cx="144" cy="116" r="11.36"/><circle cx="208" cy="116" r="11.36"/><circle cx="144" cy="148" r="11.36"/><circle cx="176" cy="148" r="11.36"/><circle cx="112" cy="180" r="11.36"/><circle cx="144" cy="180" r="11.36"/><circle cx="208" cy="180" r="11.36"/><circle cx="112" cy="212" r="11.36"/><circle cx="176" cy="212" r="11.36"/><circle cx="208" cy="212" r="11.36"/></g>
-    <g fill="#cfd1d5"><circle cx="48" cy="84" r="11.36"/><circle cx="80" cy="84" r="11.36"/><circle cx="112" cy="84" r="11.36"/><circle cx="208" cy="84" r="11.36"/><circle cx="48" cy="116" r="11.36"/><circle cx="80" cy="116" r="11.36"/><circle cx="48" cy="148" r="11.36"/><circle cx="80" cy="148" r="11.36"/><circle cx="112" cy="148" r="11.36"/><circle cx="48" cy="180" r="11.36"/><circle cx="80" cy="180" r="11.36"/><circle cx="48" cy="212" r="11.36"/><circle cx="80" cy="212" r="11.36"/></g>
-    <g fill="#4cc2ff">
-      <animate attributeName="opacity" values="1;.82;1" dur="4.2s" repeatCount="indefinite"/>
-      <circle cx="144" cy="84" r="11.36" filter="url(#glow)"/><circle cx="176" cy="116" r="11.36" filter="url(#glow)"/><circle cx="208" cy="148" r="11.36" filter="url(#glow)"/><circle cx="176" cy="180" r="11.36" filter="url(#glow)"/><circle cx="144" cy="212" r="11.36" filter="url(#glow)"/>
-    </g>
-    <path d="M204 60l3.2 8.8L216 72l-8.8 3.2L204 84l-3.2-8.8L192 72l8.8-3.2Z" fill="#4cc2ff" fill-opacity=".85">
-      <animateTransform attributeName="transform" type="rotate" values="0 204 72;20 204 72;0 204 72" dur="6s" repeatCount="indefinite"/>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#tile)"/>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#halo)"/>
+  <rect x="13.5" y="13.5" width="229" height="229" rx="52.5" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="3"/>
+  <g opacity=".1" fill="#cfd1d5">
+    <circle cx="44" cy="44" r="3"/><circle cx="68" cy="44" r="3"/><circle cx="92" cy="44" r="3"/>
+    <circle cx="44" cy="212" r="3"/><circle cx="68" cy="212" r="3"/><circle cx="212" cy="212" r="3"/><circle cx="188" cy="212" r="3"/>
+  </g>
+  <g filter="url(#softshadow)">
+    <g transform="translate(8 4) scale(0.96)">
+  <path d="M126 108 C108 97 86 93 60 97 L60 185 C86 181 108 185 126 195 Z" fill="#9fb0c2" fill-opacity=".55" transform="translate(0 5)"/>
+  <path d="M130 108 C148 97 170 93 196 97 L196 185 C170 181 148 185 130 195 Z" fill="#9fb0c2" fill-opacity=".45" transform="translate(0 5)"/>
+  <path d="M126 104 C108 93 86 89 60 93 L60 181 C86 177 108 181 126 191 Z" fill="#f0f6fc"/>
+  <path d="M130 104 C148 93 170 89 196 93 L196 181 C170 177 148 181 130 191 Z" fill="#d7e2ee"/>
+  <rect x="124" y="100" width="8" height="92" rx="4" fill="#a9b8c8" fill-opacity=".55"/>
+  <g fill="#a9b8c8">
+    <rect x="74" y="110" width="36" height="5.5" rx="2.75"/>
+    <rect x="74" y="122" width="26" height="5.5" rx="2.75"/>
+    <rect x="74" y="134" width="32" height="5.5" rx="2.75"/>
+    <rect x="74" y="158" width="22" height="5.5" rx="2.75"/>
+  </g>
+  <rect x="74" y="146" width="34" height="5.5" rx="2.75" fill="#4cc2ff"/>
+  <g fill="#a9b8c8">
+    <rect x="146" y="110" width="38" height="5.5" rx="2.75"/>
+    <rect x="146" y="122" width="28" height="5.5" rx="2.75"/>
+    <rect x="146" y="134" width="34" height="5.5" rx="2.75"/>
+    <rect x="146" y="146" width="24" height="5.5" rx="2.75"/>
+    <rect x="146" y="158" width="30" height="5.5" rx="2.75"/>
+  </g>
+  <g>
+    <path d="M118 186 L118 226 L128 218 L138 226 L138 186 Z" fill="url(#lg1-ribbon)">
+      <animateTransform attributeName="transform" type="rotate" values="-2.5 128 186;2.5 128 186;-2.5 128 186" dur="5.5s" repeatCount="indefinite"/>
     </path>
+  </g>
+  <g filter="url(#lg1-starglow)">
+    <path d="M198 50 l6.5 18.5 L223 75 l-18.5 6.5 L198 100 l-6.5-18.5 L173 75 l18.5-6.5 Z" fill="#4cc2ff">
+      <animate attributeName="opacity" values="1;.72;1" dur="3.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 198 75;14 198 75;0 198 75" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M198 63 l3.6 10.4 L212 77 l-10.4 3.6 L198 91 l-3.6-10.4 L184 77 l10.4-3.6 Z" fill="#ffffff" fill-opacity=".9"/>
+  </g>
+  <path d="M50 62 l3 8.5 8.5 3 -8.5 3 -3 8.5 -3-8.5 -8.5-3 8.5-3 Z" fill="#4cc2ff" fill-opacity=".85">
+    <animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M214 128 l2.4 6.8 6.8 2.4 -6.8 2.4 -2.4 6.8 -2.4-6.8 -6.8-2.4 6.8-2.4 Z" fill="#4cc2ff" fill-opacity=".75">
+    <animate attributeName="opacity" values="1;.3;1" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+</g>
   </g>
 </svg>
