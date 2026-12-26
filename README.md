@@ -29,7 +29,7 @@
 <p align="center">
   <b>作者名片</b> · <a href="https://github.com/ExcaliburEX">@ExcaliburEX</a> · <a href="https://kemo.xyz">kemo.xyz</a>
   <br>
-  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg"><img src="docs/images/profile/card-light.svg" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
+  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg?v=2"><img src="docs/images/profile/card-light.svg?v=2" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
 </p>
 
 [特性](#-特性) · [目录](#-目录) · [同步方式](#-同步方式) · [日记存档](#-日记存档) · [关于](#-关于)
