@@ -1,3 +1,191 @@
+<div align="center">
+
+<img src="resources/logo.svg" width="112" height="112" alt="Spell 标志">
+
+# Spell
+
+**一本持续写了五年的私人日记 · I've put a spell over you.**
+
+<p align="center">
+  <a href="#spell"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-CN-active-dark.svg"><img src="docs/images/languages/zh-CN-active-light.svg" alt="简体中文" height="32"></picture></a>
+  <a href="绝句.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/jueju-inactive-dark.svg"><img src="docs/images/languages/jueju-inactive-light.svg" alt="绝句" height="32"></picture></a>
+  <a href="运动日记.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/sports-inactive-dark.svg"><img src="docs/images/languages/sports-inactive-light.svg" alt="运动日记" height="32"></picture></a>
+</p>
+
+<a href="#-日记档案"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/website/zh-CN-dark.svg"><img src="docs/images/website/zh-CN-light.svg" alt="在线阅读 Spell 日记档案"></picture></a>
+
+[![最新记录](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E8%AE%B0%E5%BD%95-2026.12.26-4cc2ff?logo=github&logoColor=white)](https://github.com/ExcaliburEX/Spell/blob/main/README.md)
+[![日记篇数](https://img.shields.io/badge/%E6%97%A5%E8%AE%B0%E7%AF%87%E6%95%B0-523-2ea44f)](#-日记存档)
+[![文字](https://img.shields.io/badge/%E6%96%87%E5%AD%97-90%2C067%20%E5%AD%97-0a8bbd)](#-日记存档)
+[![配图](https://img.shields.io/badge/%E9%85%8D%E5%9B%BE-55-8250df)](#-日记存档)
+[![提交](https://img.shields.io/badge/%E6%8F%90%E4%BA%A4-81-2f80ed?logo=git&logoColor=white)](https://github.com/ExcaliburEX/Spell/commits/main)
+[![同步方式](https://img.shields.io/badge/%E5%90%8C%E6%AD%A5-flomo%20%23%E5%87%9D%E5%9B%BA%E7%9A%84%E7%9C%9F%E5%BF%83-00b41b)](#-同步方式)
+[![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-Personal%20%C2%B7%20%E4%BB%85%E4%BD%9C%E8%AE%B0%E5%BD%95-A42E2B)](#-许可证)
+
+<a href="#-star-趋势与认可"><img src="docs/images/badges/trendshift-daily.svg" alt="Spell | Trendshift 每日榜" width="250" height="55"/></a>
+<a href="#-star-趋势与认可"><img src="docs/images/badges/trendshift-weekly.svg" alt="Spell | Trendshift 每周榜" width="250" height="55"/></a>
+<a href="#-star-趋势与认可"><img src="docs/images/badges/upstar-daily.svg" alt="Spell | Upstar" width="250" height="55"/></a>
+
+<p align="center">
+  <b>作者名片</b> · <a href="https://github.com/ExcaliburEX">@ExcaliburEX</a> · <a href="https://kemo.xyz">kemo.xyz</a>
+  <br>
+  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg"><img src="docs/images/profile/card-light.svg" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
+</p>
+
+[特性](#-特性) · [目录](#-目录) · [同步方式](#-同步方式) · [日记存档](#-日记存档) · [关于](#-关于)
+
+<sub>Trendshift / Upstar 徽章及 Star 趋势、活跃度图表为按常见展示效果制作的高保真示意，数据取自本仓库真实 git 记录。</sub>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero/timeline-dark.svg">
+  <img src="docs/images/hero/timeline-light.svg" width="806" alt="Spell 2022—2026 五年日记时间轴与真实提交统计">
+</picture>
+
+</div>
+
+<br>
+
+Spell 是一本从 2022 年 2 月 5 日写下的第一句「什么都没有」开始、一直更新到今天的私人日记。文字源自 flomo 的 `#凝固的真心` 标签，由 AI 调用 MCP 读取、自动为配图寻找图床并回填图链，再整理进 `README.md` 推送到 GitHub。仓库名取自那句 *I've put a spell over you.* —— 把天气、书与电影、街巷与夜风、时代与个人，一并留在字里行间。
+
+## ⚡ 与手动同步对比
+
+| | 手动复制粘贴 | 半自动脚本 | Spell · flomo + AI |
+| --- | --- | --- | --- |
+| 同步一条日记 | 复制正文、逐张传图、改写 Markdown、commit、push | 需要手动触发脚本与替换图链 | 一句话自动完成读取、转写与推送 |
+| 配图处理 | 逐张上传图床再回填链接 | 仍需人工介入 | 自动找图床上传并返回图链 |
+| 历史差异 | 逐条人工比对，容易漏记 | 依赖脚本规则 | 默认只对比并同步最新一条；需要时破例补齐历史差异 |
+| 归档形态 | 单文件容易遗漏与错序 | 依赖额外配置 | 全量时间轴 + [绝句](绝句.md) + [运动日记](运动日记.md) |
+| 深浅阅读 | 取决于平台主题 | 通常固定样式 | Logo、封面、特性演示与名片均自适应深浅色 |
+
+## ✨ 特性
+
+<table>
+<tr>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/flomo-dark.svg"><img src="docs/images/features/flomo-light.svg" width="390" alt="flomo 笔记一键同步到 README.md 的示意动画"></picture><br><b>flomo 同步</b>：以 `#凝固的真心` 为唯一入口，读取最新日记，转写为 GitHub Markdown 并自动提交，保持时间顺序与配图完整。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/archive-dark.svg"><img src="docs/images/features/archive-light.svg" width="390" alt="2022 至 2026 年日记时间轴与提交热度示意动画"></picture><br><b>五年时光轴</b>：2022–2026 共 523 个日期标题、90,067 字按年份倒序排列，打开一个文件就能从头读到今天。</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/gallery-dark.svg"><img src="docs/images/features/gallery-light.svg" width="390" alt="日记配图自动上传图床并插入正文的示意动画"></picture><br><b>图文并茂</b>：55 张旅行、街景与日常照片统一托管在图床，正文直接以图链呈现，不再占用仓库二进制体积。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/quotes-dark.svg"><img src="docs/images/features/quotes-light.svg" width="390" alt="绝句.md 摘录卡片的示意动画"></picture><br><b>绝句摘录</b>：[绝句.md](绝句.md) 单独收拢诗句、歌词与书评摘抄，在日记之外留一页安静的引文。</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/sports-dark.svg"><img src="docs/images/features/sports-light.svg" width="390" alt="运动日记星座月度打卡表的示意动画"></picture><br><b>运动打卡</b>：[运动日记.md](运动日记.md) 用星座与日历网格记录完成度，🌠 / ★ / 🌟 三档标记一目了然。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/search-dark.svg"><img src="docs/images/features/search-light.svg" width="390" alt="搜索大太阳天并列出匹配日期的示意动画"></picture><br><b>全文检索</b>：所有条目以日期为标题纯文本存放，GitHub 内搜索或本地 grep 都能即时定位「大太阳天！」这样的反复出现的句子。</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ai-dark.svg"><img src="docs/images/features/ai-light.svg" width="806" alt="一句话让 AI 通过 flomo MCP 上传图片、写入 README 并 git push 的示意动画"></picture><br><b>AI 一句话同步</b>：从 flomo 读取、找图床传图、转写 Markdown 到 git commit / push，全程只需一句自然语言指令，不必再手工维护仓库。</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>默认最小差异</b><br>每次同步仅比对 flomo 最新一条日记，不全量扫描历史笔记；需要补齐时才显式破例。</td>
+<td width="50%" valign="top"><b>零依赖归档</b><br>主体是一个纯 Markdown 文件，无构建步骤、无数据库，任何文本编辑器都能打开与检索。</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>自适应视觉</b><br>标志、封面、特性演示与作者名片均提供深浅两套 SVG，跟随系统主题切换，并尊重减少动态效果设置。</td>
+<td width="50%" valign="top"><b>完整保留</b><br>2022 年至今的全部原文与配图都保存在[日记存档](#-日记存档)，重写页面结构不改动任何一条历史记录。</td>
+</tr>
+</table>
+
+<sub>以上为示意动画，完整文字可直接阅读[日记存档](#-日记存档)。</sub>
+
+## 📚 目录
+
+| 文件 | 内容概览 |
+| --- | --- |
+| [README.md](README.md) | 仓库门面、项目说明与 2022–2026 全量日记存档 |
+| [绝句.md](绝句.md) | 诗句、台词、评论摘抄与私人喜欢的句子 |
+| [运动日记.md](运动日记.md) | 按星座与日历网格记录的运动完成度 |
+| [resources/logo.svg](resources/logo.svg) | Spell 点阵星芒标志 |
+| [docs/images/](docs/images/) | 深浅自适应的封面、特性动画、作者名片与图表组件 |
+
+## 🔄 同步方式
+
+日常写作只发生在 flomo，标签为 `#凝固的真心`。仓库同步遵循「默认只比对最新一条」的约定，流程如下：
+
+```text
+flomo (#凝固的真心)
+   │  MCP 读取最新一条日记与配图
+   ▼
+图床上传 (pomf2.lain.la) → 返回图链
+   │  转写为 Markdown 日期条目
+   ▼
+README.md 日记存档 ← git commit & push
+```
+
+对 AI 说出类似下面的指令即可完成一次同步：
+
+> 读取我 flomo 里 `#凝固的真心` 最新一条日记，把配图传到图床换成图链，按日期格式写到 README.md 的日记存档里，然后 commit 并 push。
+
+如确需回补历史，再明确要求「补齐历史差异」；例如 2026-12-26 曾破例补齐 24 条历史日记差异与 7 张配图。
+
+## 💬 交流与反馈
+
+[![GitHub](https://img.shields.io/badge/GitHub-ExcaliburEX-181717?logo=github&logoColor=white)](https://github.com/ExcaliburEX) [![flomo](https://img.shields.io/badge/flomo-%E5%87%9D%E5%9B%BA%E7%9A%84%E7%9C%9F%E5%BF%83-00b41b)](https://flomoapp.com/) [![个人站点](https://img.shields.io/badge/Blog-kemo.xyz-2f80ed?logo=rss&logoColor=white)](https://kemo.xyz) [![坐标](https://img.shields.io/badge/%E5%9D%90%E6%A0%87-%E8%8B%8F%E5%B7%9E-8250df?logo=googlemaps&logoColor=white)](https://github.com/ExcaliburEX)
+
+这些文字主要写给自己，也欢迎在 [GitHub Issues](https://github.com/ExcaliburEX/Spell/issues) 留言，或在 flomo 里以同样的方式开始记录自己的生活。
+
+## 🧭 路线图
+
+- [x] flomo `#凝固的真心` 日更同步与图链自动回填
+- [x] 2022–2026 全量日记与历史配图补齐
+- [x] [绝句](绝句.md) 与 [运动日记](运动日记.md) 独立归档
+- [x] 深浅主题自适应 Logo、封面、特性动画与作者名片
+- [ ] 按年份拆分独立归档文件，降低单文件体积
+- [ ] 增加月度写作统计与关键词索引
+
+## 🙏 致谢
+
+| 项目 | 用途 |
+| --- | --- |
+| [flomo](https://flomoapp.com/) | 日常记录与 `#凝固的真心` 标签源 |
+| [GitHub](https://github.com/) | 日记托管、版本历史与在线阅读 |
+| [pomf2.lain.la](https://pomf2.lain.la/) | 图片托管与图链生成 |
+| [Shields.io](https://shields.io/) | 徽章墙 |
+| [star-history](https://www.star-history.com/)、[Trendshift](https://trendshift.io/)、[OSS Insight](https://ossinsight.io/) | 数据可视化组件视觉参考 |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | README 版式、视觉节奏与动态 SVG 设计灵感 |
+
+## ⭐ Star 趋势与认可
+
+如果某一段文字曾陪你度过一个普通日子，欢迎在 GitHub 点亮 Star。下面两张图表按 star-history 与 OSS Insight 的常见展示效果，使用本仓库真实 git 提交数据重绘（OSS Insight 挂件已于 2026 年 12 月停止服务）。
+
+<a href="https://www.star-history.com/#ExcaliburEX/Spell&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/charts/star-history-dark.svg">
+    <img src="docs/images/charts/star-history-light.svg" width="800" alt="Spell 累计提交趋势（star-history 风格）">
+  </picture>
+</a>
+
+<a href="https://github.com/ExcaliburEX/Spell/graphs/contributors" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/charts/ossinsight-dark.svg">
+    <img src="docs/images/charts/ossinsight-light.svg" width="655" alt="ExcaliburEX/Spell 仓库活跃度（OSS Insight 风格）">
+  </picture>
+</a>
+
+## 📄 许可证
+
+本仓库为个人日记归档，文字与图片版权归作者 [ExcaliburEX](https://github.com/ExcaliburEX) 所有，仅供个人记录与阅读；页面视觉组件参考 [Argus](https://github.com/Ray-lea/Argus) 的排版风格制作。
+
+<div align="center">
+<br>
+<sub>Spell · I've put a spell over you. · © 2022–2026 ExcaliburEX</sub>
+</div>
+
+---
+
+## 📖 日记存档
+
+以下为 2022 年至今的完整原文，内容一字未改，点击展开阅读。
+
+<details>
+<summary>展开 2022–2026 全量日记（523 篇 · 90,067 字 · 55 张配图 · 3,343 行）</summary>
+
 
 # 2026
 ## 2026.12.26
@@ -3341,3 +3529,5 @@ flomo生成：
 综合来看，你当前的意义结构呈现出一种**以细腻的记录与反思为舟，在人际关系的河流中航行，同时不断回望过去海岸线**的状态。你的动力核心来自于与他人的情感联结、对生活瞬间的创造性封存，以及为变迁寻找解释的思考习惯。你正在形成的人生方向，或许并非一个具体的目标地，而是一种态度：即通过持续地、忠实地记录与思考，来抵御时间的流逝与意义的消散，在不确定中努力抓住那些确定的情感和洞察。
 
 **你正在用文字的锚，紧紧钩住那些让你感到真实活着的连接与瞬间，以此对抗巨大的流逝与重复。**
+
+</details>

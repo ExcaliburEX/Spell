@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="126" viewBox="0 0 390 126" role="img" aria-label="flomo 一键同步到 GitHub"><title>flomo 一键同步到 GitHub</title><style>.t{font-family:'Segoe UI Variable Text','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif}.d{font-family:'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="389" height="125" rx="10.5" fill="#f6f8fa" stroke="#d1d9e0"/>
+
+<rect x="14" y="22" width="124" height="82" rx="7" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="28" cy="35" r="4" fill="#ffc300"/><text x="39" y="39" class="t" font-size="10" font-weight="600" fill="#1f2328">flomo · #凝固的真心</text>
+<rect x="26" y="46" width="92" height="6" rx="3" fill="#d0d7de"><animate attributeName="opacity" values=".35;1;.35" dur="3s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="26" y="61" width="76" height="6" rx="3" fill="#d0d7de"><animate attributeName="opacity" values=".35;1;.35" dur="3s" begin="0.45s" repeatCount="indefinite"/></rect><rect x="26" y="76" width="86" height="6" rx="3" fill="#d0d7de"><animate attributeName="opacity" values=".35;1;.35" dur="3s" begin="0.90s" repeatCount="indefinite"/></rect>
+<path d="M150 63h64" stroke="#0a8bbd" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle r="4" fill="#0a8bbd"><animateMotion dur="2.8s" repeatCount="indefinite" path="M150 63h64"/></circle>
+<path d="M208 57l8 6-8 6" fill="none" stroke="#0a8bbd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="226" y="22" width="150" height="82" rx="7" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="240" cy="35" r="4" fill="#0a8bbd"/><text x="251" y="39" class="t" font-size="10" font-weight="600" fill="#1f2328">README.md</text>
+<rect x="240" y="49" width="122" height="6" rx="3" fill="#0a8bbd" fill-opacity=".75"/>
+<rect x="240" y="63" width="104" height="6" rx="3" fill="#d0d7de"/>
+<rect x="240" y="77" width="112" height="6" rx="3" fill="#d0d7de"/>
+<rect x="240" y="91" width="62" height="6" rx="3" fill="#0a8bbd" fill-opacity=".45"/>
+<circle cx="358" cy="35" r="5" fill="#0a8bbd" fill-opacity=".2"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle>
+</svg>
