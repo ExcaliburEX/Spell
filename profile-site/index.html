@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="柯摩 · 十二年：一部写在 README 里的私人日记的完整用户画像 —— 名片、时间线、性格内核、书写曲线、热力图、关系星图、关系志、工作与智识、审美与语言指纹、结论与数据卡。">
+  <meta name="theme-color" content="#070b14">
+  <title>柯摩 · 十二年 | 用户画像</title>
+  <link rel="preload" href="fonts/source-han-serif-sc.woff2" as="font" type="font/woff2" crossorigin>
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23070b14'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f2c777'/%3E%3Ccircle cx='44' cy='20' r='2.2' fill='%23fff'/%3E%3Ccircle cx='18' cy='44' r='1.6' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="回到首页">
+    <b>柯摩</b><span>KEMO · 2014—2026</span>
+  </a>
+  <nav class="nav" aria-label="章节导航">
+    <a href="#portrait">速写</a>
+    <a href="#timeline">时间轴</a>
+    <a href="#kernel">性格</a>
+    <a href="#curve">曲线</a>
+    <a href="#heat">热力</a>
+    <a href="#people">名字</a>
+    <a href="#network">星图</a>
+    <a href="#bios">关系志</a>
+    <a href="#work">智识</a>
+    <a href="#life">生活</a>
+    <a href="#conclusion">结论</a>
+  </nav>
+  <button id="themeToggle" class="theme-btn" type="button" aria-pressed="false" title="切换深夜 / 大太阳天">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="theme-label">大太阳天</span>
+  </button>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">A PORTRAIT IN 180,330 CHARACTERS</div>
+          <h1>柯摩<span class="dot-mark">.</span></h1>
+          <div class="hero-latin">KEMO &nbsp;/&nbsp; EXCALIBUR EX &nbsp;/&nbsp; SUZHOU</div>
+          <p class="hero-quote" aria-live="polite"><span id="typed">我还是我吗？</span><span class="cursor" aria-hidden="true"></span></p>
+          <p class="hero-sub">一个用十二年、十八万字与时间谈判的人。</p>
+        </div>
+
+        <div class="orbit" aria-hidden="true">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+          <div class="sun"></div>
+          <div class="planet"></div>
+          <div class="planet p2"></div>
+          <div class="note">I'VE PUT A SPELL OVER YOU</div>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="num"><span data-count="855">855</span><em>篇</em></div>
+          <div class="lab">日记 · ENTRIES</div>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-count="180330" data-comma="1">180,330</span><em>字</em></div>
+          <div class="lab">文字 · CHARACTERS</div>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-count="279">279</span><em>张</em></div>
+          <div class="lab">配图 · PHOTOS</div>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-count="12">12</span><em>年</em></div>
+          <div class="lab">2014 — 2026</div>
+        </div>
+      </div>
+      <div class="hero-foot">数据截至 2026.12.27 · 共 91 次提交 · 含「再回首」331 篇 · 存档 6,468 行</div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">SCROLL</div>
+  </section>
+
+  <!-- ================= CONTENTS ================= -->
+  <div class="toc-strip" aria-label="全卷索引">
+    <div class="wrap">
+      <div class="toc-title">INDEX &nbsp;·&nbsp; 全卷十二章</div>
+      <div class="toc-grid">
+        <a href="#portrait"><span>01</span>名片与速写</a>
+        <a href="#timeline"><span>02</span>十二年时间线</a>
+        <a href="#kernel"><span>03</span>性格内核 · 六条主线</a>
+        <a href="#curve"><span>04</span>书写曲线</a>
+        <a href="#heat"><span>05</span>月历热力图</a>
+        <a href="#people"><span>06</span>名字与词频</a>
+        <a href="#network"><span>07</span>关系星图</a>
+        <a href="#bios"><span>08</span>关系志 · 他们各自的场景</a>
+        <a href="#tension"><span>09</span>六组张力</a>
+        <a href="#work"><span>10</span>工作与智识</a>
+        <a href="#life"><span>11</span>审美与语言指纹</a>
+        <a href="#conclusion"><span>12</span>结论 · 数据卡 · 寄语</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 01 PORTRAIT ================= -->
+  <section id="portrait" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">01 &mdash; PORTRAIT</div>
+          <h2 class="sec-title">一个用记录<br><em>确认存在</em>的人</h2>
+        </div>
+        <p class="sec-desc">他是谁，不必从星座或 MBTI 说起。从 2014.3.12 那篇蜡烛开始，到 2026.12.27 那篇游轮婚礼，十二年、十八万字，他把自己写成了一个人。</p>
+      </div>
+
+      <p class="doc-note reveal"><b>依据：</b>README.md 全文（2014.3.12 — 2026.12.27，855 篇，180,330 字，279 张配图，6,468 行，含「再回首」331 篇，截至 2026.12.27 共 91 次提交）通读所得。<b>说明：</b>以下所有判断都尽量落在文本证据上；涉及未在文中明示的背景（如院校、职务），用词保留余地，不作武断。</p>
+
+      <div class="portrait-grid">
+        <div class="reveal">
+          <p class="lead">「意义」在正文里出现 <strong>94 次</strong>。2024.6.17，他给出过自己的答案：<strong>「执笔记录一切便是意义。」</strong></p>
+          <p class="body-copy">他是<b>柯摩</b>，网上的名字是 ExcaliburEX。苏州，华为车控软件/工具研发，苏州大学计算机硕士。根在安徽枞阳的乡村，生年 1994，农历九月初六。</p>
+          <p class="body-copy">他高敏感、怀旧、爱自嘲；写「大太阳天！」48 次、云 61 次、四妹 188 次。他觉得自己只是「麻瓜式人生」，却又从未放下「被选召的孩子」的骄傲。他在工作里造工具，在生活里造索引，把日子写进时间轴、版本号、热力图。</p>
+          <p class="body-copy">他真正害怕的不是失败，是<b>遗忘与不被看见</b>。他真正的天赋不是写代码、也不是炒股，而是<b>感受力与结构感</b>：能在一朵云、一条马路、一场饭局里辨出命运，再把它安放进一个有时间轴、有索引的系统里。</p>
+          <p class="body-copy">2026.12.27，他用一下午让 AI 把母亲三年的检验报告变成一座「身体健康数据分析预测平台」，又与四妹在风里看完婚礼场地，说「找到了最佳解」。<b>技术最终被他用来做两件事：留住记忆，照顾爱的人。</b></p>
+
+          <div class="quote-strip reveal" style="--d:.1s">
+            「我还是我吗？」——是。从 2014 年蜡烛下方的少年，到 2026 年在 AI 里给生活装索引的人，内核一直是：想认真活、认真爱、认真记住。
+            <small>画像结论 · 2026.12.27</small>
+          </div>
+        </div>
+
+        <aside class="namecard reveal" style="--d:.15s" aria-label="柯摩名片">
+          <h3>柯摩</h3>
+          <div class="en">KEMO / EXCALIBUR EX</div>
+          <dl class="kv">
+            <dt>姓名</dt>
+            <dd>柯摩</dd>
+            <dt>网络身份</dt>
+            <dd>ExcaliburEX（GitHub）/ kemo.xyz / 公众号「可爱的柯摩」</dd>
+            <dt>坐标</dt>
+            <dd>苏州（工作与日常：独墅湖、尹山湖、斜塘、桑田岛）；根在安徽枞阳（枞阳—庐江—泥河一带的乡村）</dd>
+            <dt>生年</dt>
+            <dd>1994 年，农历九月初六；2024 年满 30，2025 年 31</dd>
+            <dt>学历</dt>
+            <dd>苏州大学计算机科学与技术学院硕士（2019 级，约 2021 年底—2022 年初毕业）；更早的学校记忆：航院、通大、苏大游泳馆（2009 年 7 月 22 日日全食）</dd>
+            <dt>职业</dt>
+            <dd>华为 · 车控软件 / 工具研发（苏州研究所；约 2022 年入职至今；DBC 自动化、SHD 诊断路由、VOS 切换、RTE、软件平台切换、「工具组」、ADS、尊界/尚界等）</dd>
+            <dt>长期工程</dt>
+            <dd>Spell（这本日记）· kemo.xyz · 早年日记仓库 <em>Daily-Plan-In-Graduate-Life</em> · flomo 标签 <em>#凝固的真心</em></dd>
+            <dt>近况</dt>
+            <dd>与四妹筹备 2027 年 4 月的婚礼（看了金鸡湖游轮、悦山府，一致倾向游轮婚礼）；为母亲三年检验报告做了「身体健康数据分析预测平台」</dd>
+          </dl>
+          <div class="quote-strip" style="font-size:15px;margin-top:18px">
+            一个用十二年、十八万字与时间谈判的人：一边觉得「没什么可坚持了」，一边把「记录」坚持到了今天——并且，正在用 AI 把它变成照顾所爱之人的方式。
+            <small>一句话 · 2014.03.12 — 2026.12.27</small>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 TIMELINE ================= -->
+  <section id="timeline" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">02 &mdash; TIMELINE</div>
+          <h2 class="sec-title">十二年，<em>一条线</em></h2>
+        </div>
+        <p class="sec-desc">不是平顺的一条线：有过断笔五个多月的 2021，有过整年只留一篇的 2022 与 2023；然后他回来，2025 年写下 288 篇。把这条线拉直，是他自己。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2014</span>
+          <div class="tl-card">
+            <div class="tl-date">2014.03.12 &nbsp;·&nbsp; 中雨 10℃</div>
+            <h3>几十根蜡烛，摆出「生命」</h3>
+            <p>班会用几十根蜡烛摆出「生命」二字。他说人生如烛火，会被风吹灭，但只要有人轻轻点一下又会燃起来；人生就是一次次充满可能的事件拼接而成。</p>
+            <q>你若孤零零的一根蜡烛，熄灭与否，对于大环境来说，没有人会在意。但只需记住点燃你的那一位。</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2018</span>
+          <div class="tl-card">
+            <div class="tl-date">2018.04.02 &nbsp;·&nbsp; 2018.04.09</div>
+            <h3>真嗣，母亲，与「那年夏天」</h3>
+            <p>两篇长文，已经是后来所有主题的雏形：<b>情绪无处表达、封闭自己、「我就是真嗣」、「一切始于那年夏天」、「母亲受苦了一辈子」、「我比不了任何人」</b>。</p>
+            <p>这两篇埋着两条贯穿十二年的暗线：<b>家庭之痛</b>（母亲、父亲、那个「夏天」）与<b>自我怀疑</b>（自卑、不被看见）。</p>
+            <q>「与其满腔热情被泼冷水，悲伤愁苦被骂矫情，还不如发个表情抖个机灵。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2019</span>
+          <div class="tl-card">
+            <div class="tl-date">2019.09 &nbsp;·&nbsp; 苏大读研</div>
+            <h3>口琴、打卡与第一次心动</h3>
+            <p>入苏大读研，加入实验室、研会新闻中心；开始打卡：口琴、日语、健身、机器学习、阅读。在庭院深夜吹《月亮》，把 2019 年冬天练琴当作自我救赎。</p>
+            <p>日记里是<b>暗恋、被拒绝、再试探</b>（「圣楠」），以及一群实验室/宿舍的朋友：行健、忠太、昆仑、啪啪哲、乌雕云、小治、浩哥、宝俊、靖靖、旺旺、钱慧……</p>
+            <q>「她站在操场上，期盼我的归来……等我紧赶慢赶到了，见到她又不知道说什么了。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2020</span>
+          <div class="tl-card">
+            <div class="tl-date">2020.08.15 &nbsp;·&nbsp; 2020.10.06</div>
+            <h3>大黄离世，与言牵手</h3>
+            <p>8.15 大黄离世。10.6 与<b>言</b>牵手，开始第一次认真的恋爱：100 天、200 天、300 天都被认真记下；蛋饼、可乐鸡翅、三元一村、电信住宿大楼、南京博物院的头贴着头。</p>
+            <q>「我生命的密度、脑子里装的东西、无敌的快乐，因为我感受到了爱的甜美！」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2021</span>
+          <div class="tl-card">
+            <div class="tl-date">2021.02.10 &nbsp;→&nbsp; 2021.08.16</div>
+            <h3>一半的耳朵，和没说出口的再见</h3>
+            <p>2.10 左耳突发性耳聋；2.14 在合肥确诊「一半几率可能恢复」，被啪啪连夜带去扬州，住院、挂水、耳鸣：「我想开始记录我的症状，可我害怕这是我最后听见声音的瞬间。」</p>
+            <p>6 月毕业季；8.2 起气氛骤变，8.16 收到「没有那么喜欢」，<b>分手</b>。此后停笔五个多月。</p>
+            <q>「我由听见变成听不见，我由乐观变为悲观，我由短暂快乐变为无尽痛苦……我已经不会快乐了。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2022</span>
+          <div class="tl-card">
+            <div class="tl-date">2022.02.05 &nbsp;·&nbsp; 全年唯一一篇</div>
+            <h3>魔咒，与宥匣</h3>
+            <p>「我说过不再写日记了，但这不是日记……这是一个魔咒，无论是我给自己下的还是来自于他人的无心，我已然困顿在这宥匣之内，无法逃脱。」</p>
+            <q>「这是一个魔咒……我已然困顿在这宥匣之内，无法逃脱。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2023</span>
+          <div class="tl-card">
+            <div class="tl-date">2023.04.30 &nbsp;·&nbsp; 2023.08.31</div>
+            <h3>沉默里发生的事</h3>
+            <p>这两年是全文最稀薄、也最沉重的空白；2023 全年只有 8.31 一篇。但日记里留下了几个影子：毕业、入职华为、与<b>四妹</b>在一起（约 4.30）、<b>母亲住院</b>（6.4 深夜—6.5 凌晨，此后是「母亲一周年治疗」的纪念日）。</p>
+            <p>他后来写：「2023 这一年，我想比 2020、2021 还要痛苦很多倍。」</p>
+            <q>「2023 这一年，我想比 2020、2021 还要痛苦很多倍。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2024</span>
+          <div class="tl-card">
+            <div class="tl-date">2024.01.04 &nbsp;→&nbsp; 2024.10.08</div>
+            <h3>三十岁，回来写字</h3>
+            <p>1.4 恢复零星书写：「逐渐丧失的表达欲……像行尸走肉」；8 月之后重新密集，写黑神话·悟空、奥运会、看房、拔牙、生日、30 岁的自白、国庆全家横跨苏豫的公路旅行。「30 岁，这天与往常的一天没有什么不同」，四妹穿上初见时的衣服。</p>
+            <p>年内计划：重读神经科学、看一本一千页的小说、「把自己一部分放进生活」。</p>
+            <q>「我还是决定回到以前的我，执笔记录一切便是意义。坚持我的写作 / 坚持我的阅读 / 坚持我的口琴 / 坚持我的认知 / 坚持我的输出，对这个世界有价值的东西。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2025</span>
+          <div class="tl-card">
+            <div class="tl-date">2025 全年 &nbsp;·&nbsp; 288 篇</div>
+            <h3>日更之年，与一把椅子</h3>
+            <p>工作强度升到顶点（深夜 23 点、凌晨 2 点下班，绩效 B，年终奖沟通，续签恐慌）；四妹反复失业、考公、找工作、买车、做穿搭号；四妹看到母亲聊天记录后大吵一架（11.22）；11 月底四妹开始「不在身边的日子」；他每月固定给母亲生活费；老友行健、忠太、昆仑、曹阳、家珠的生活各有悲欢；他开始做运动打卡日历。</p>
+            <p>关键词：<b>重复、疲惫、大太阳天、四妹、母亲、行情、想要一把椅子/一张干净的书桌、想「找回以前诗意的自己」</b>。</p>
+            <q>「对我来说有个好看干净的桌搭，以及好坐的椅子的地方就已足够……简直绝美。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2026</span>
+          <div class="tl-card">
+            <div class="tl-date">2026 春节 &nbsp;·&nbsp; 2 月</div>
+            <h3>分崩离析的除夕，与 AI 浪潮</h3>
+            <p>春节回乡：奶奶住院、与母亲激烈争吵、「分崩离析的除夕」；与发小家珠走几十公里山路采风，给旧屋、旧羊场、旧水库编悬疑故事（「青山水库杀人事件」）。</p>
+            <p>2 月 Seedance 2.0、大模型新版本轮番刷屏，AI 焦虑升温：<b>「以后比的是审美、设计、感知、知识面，怎么熟练运用 AI，而不是技术本身。」</b></p>
+            <q>「我们三都不喜欢看春晚，全程没有人发表评论。这是一个分崩离析的除夕。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2026</span>
+          <div class="tl-card">
+            <div class="tl-date">2026.04 — 06 &nbsp;·&nbsp; 搬家</div>
+            <h3>从旧屋，往新家去</h3>
+            <p>拔牙、看房、<b>搬家到新家</b>（装了网、投影、买了显示器，四妹在投影前，他在电脑前）；表妹结婚、雨中无言；陪四妹看红疹；行健得了抑郁症（5.27 只写下「不知道该如何是好」）。</p>
+            <q>「与这里的或痛苦或快乐或无奈的记忆告别……与这四年告别，仅此而已。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2026</span>
+          <div class="tl-card">
+            <div class="tl-date">2026.06 — 08 &nbsp;·&nbsp; 巨亏与重病</div>
+            <h3>股市、东野圭吾与 7.28</h3>
+            <p>6—7 月股市连续巨亏（「连续一个月的爆亏」）、开始停更；7.23 东野圭吾去世（「感觉我这一辈子好像已经结束」）；7.27「八仙」电影；<b>7.28 母亲重病</b>（8.1 记「母亲重病」）；此后日记稀疏。</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2026</span>
+          <div class="tl-card">
+            <div class="tl-date">2026.11.09 &nbsp;·&nbsp; 11.15</div>
+            <h3>翻过了山</h3>
+            <p>等待了 14 年，从航院到华为。六天后，BLG 一穿四 LCK，「16 年来史上含金量最高的冠军」；二次元的梦在现实里闭环。</p>
+            <q>「等待了 14 年，从航院到华为，14 年，郁郁寡欢 14 年，今天，我们终于翻过了山。终于赢了……执念终于可以消散了。」</q>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2026</span>
+          <div class="tl-card">
+            <div class="tl-date">2026.11.26 — 12.26</div>
+            <h3>大太阳天、长梦与「还是我吗」</h3>
+            <p>11.26、12.5「大太阳天！」；12.20 一场长梦（梦见与母亲相拥而泣，说「还年轻」）；12.24 平安夜「没什么想表达的」；12.26 做成 AI 同步日记，同时写「从梦中惊醒的次数越来越多……我……还是我吗？我都做了什么！」</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span><span class="tl-year">2026</span>
+          <div class="tl-card">
+            <div class="tl-date">2026.12.27 &nbsp;·&nbsp; 最新一篇</div>
+            <h3>四月的游轮，母亲的三年报告</h3>
+            <p>大太阳天、失眠早醒。上午用 WorkBuddy 复刻 README 样式，感叹「AI 时代你要知道你不知道什么更重要」；下午让 AI 花 5 小时轮询截图<b>母亲三年的全部检验报告</b>，晚上生成「母亲身体病况健康数据分析预测平台」——「它比任何人都要了解母亲的身体状况，包括她的主治医生」。</p>
+            <p>同时与四妹看了明年 4 月的婚礼场地（金鸡湖游轮、悦山府），<b>「我们一致认为游轮是最佳解决方案」</b>；去点痣（2027 年第一天要告别右脸最大的那颗）；回来继续用 AI 搞创作。他列出「未来缺乏的三种人」：知道自己不知道什么的人、有丰富踩坑经验的人、会问有价值的问题的人。</p>
+            <q>「我们一致认为游轮是最佳解决方案，经历了无数草坪婚礼的失望，我们找到了最佳解。」</q>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 KERNEL ================= -->
+  <section id="kernel" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">03 &mdash; SIX THREADS OF CHARACTER</div>
+          <h2 class="sec-title">性格内核：<em>六条主线</em></h2>
+        </div>
+        <p class="sec-desc">把十二年的句子拆开，能抽出六根不断线的丝。它们互相缠绕，构成「柯摩」这个人的底色。</p>
+      </div>
+
+      <div class="kernel-grid">
+        <article class="kernel-card reveal">
+          <div class="kernel-head"><span class="kernel-no">01</span><h3>高敏感的「意义考古者」</h3></div>
+          <p>全文出现「意义」<b>94 次</b>。他反复追问「我活着的意义是什么」「工作没有意义」「如何赋予意义」。他从 2014 年就相信，人要在日常的沙土里挖出闪光的碎片；2024.6.17 写下的结论最像他的人生纲领。</p>
+          <span class="q-line">「我还是决定回到以前的我，执笔记录一切便是意义。」<br>「坚持我的写作 / 坚持我的阅读 / 坚持我的口琴 / 坚持我的认知 / 坚持我的输出，对这个世界有价值的东西。」<small>2024.06.17</small></span>
+          <p style="margin-top:14px">这不是抽象的哲学，而是他的生存方式：<b>记录 = 证明自己真实活过</b>。没有记录的一天，对他而言像没活过。</p>
+        </article>
+
+        <article class="kernel-card reveal" style="--d:.06s">
+          <div class="kernel-head"><span class="kernel-no">02</span><h3>怀旧的守夜人</h3></div>
+          <p>他是那种会把 2016 年的一张合影、一句「2013 年宿舍深夜过生日，大家拿出各自最珍贵的东西」记上十几年的人；会反复写「去年今日」「上一次这样的光景」「故地重游」。世界在他的笔下总是「那时的光景再也回不去了」：</p>
+          <ul>
+            <li>老武 2025 年结婚，他写「过去属于我们的时代早已悄然落幕」；</li>
+            <li>超哥带着孩子，他写「我知道过去属于我们的时代正在远去」；</li>
+            <li>2026 年春节走的山路、旧羊场、废弃房子，他给它们编「青山水库杀人事件」。</li>
+          </ul>
+          <p style="margin-top:10px">他的怀旧不是病，是他把「失去」变成故事、把故事变成「凝固」的仪式：<b>「凝固的真心」</b>。</p>
+        </article>
+
+        <article class="kernel-card reveal">
+          <div class="kernel-head"><span class="kernel-no">03</span><h3>真嗣式的内省者</h3></div>
+          <p>他的精神自画像长期是《EVA》里的碇真嗣：敏感、畏缩、渴望被理解又害怕被拒绝，用「独白」代替倾诉。</p>
+          <ul>
+            <li>2018：「我恐怕永远是那个走不出自我的真嗣」；</li>
+            <li>2019：「我就是真嗣，那个没长大的真嗣，别人的评价与我无关」；</li>
+            <li>2025：「我还是我吗？……我时常在想，我还是我吗？譬如今日之事之行径之心路」；</li>
+            <li>2026：「从梦中惊醒的次数越来越多，而每次惊醒一次，我便更加觉得自己陌生。」</li>
+          </ul>
+          <p style="margin-top:10px">他是一个对「自己是否变了」高度警觉的人；而这份警觉本身，恰恰证明他没变。</p>
+        </article>
+
+        <article class="kernel-card reveal" style="--d:.06s">
+          <div class="kernel-head"><span class="kernel-no">04</span><h3>忠诚的倾听者，也是聚会里沉默的那个人</h3></div>
+          <p>朋友有难，他总是到场：为父亲看病问子修；为朋友写脚本；参加一场场婚礼（对婚礼仪式充满批判，却总还是去了）；给 AAA 的们当「工具人」；在「股 X 行动」「互无秩条约」里跟忠太并肩；劝行健、陪昆仑、等啪啪。</p>
+          <p>但在饭桌上，他常写：</p>
+          <span class="q-line">「挚友，知己已不在身边，各自面面相觑，眼神无法搁置……好像给自己一个正当的不说话的理由。」<br>「大家依旧是惜字如金的依旧惜字如金，埋头苦吃的继续埋头苦吃……玩手机不是，不玩手机也只能看着菜发呆。」</span>
+          <p style="margin-top:10px">他渴望的灵魂饭局是「说说理想与衷肠」的那种，现实却常是干杯和手机。</p>
+        </article>
+
+        <article class="kernel-card reveal">
+          <div class="kernel-head"><span class="kernel-no">05</span><h3>技术乐观主义者的隐忧</h3></div>
+          <p>他天生爱「造工具」：从 2019 年做博客、写爬虫、AIStickerSearcher 表情包搜索器（作为圣诞礼物）、DaVinci 插件，到 2024 年的 DBC 自动化、SHD 诊断路由、2025 年 Claude Code 做需求、2026 年用 MCP 把 flomo 日记自动推上 GitHub。</p>
+          <p>他对 AI 的判断清醒而超前：<b>「以后比的是审美，设计，感知，知识面，怎么熟练运用 AI，而不是技术本身。」</b></p>
+          <p>但他同时恐惧：「从 7、8 月到现在……我们多久会被 AI 取代，以及所有人一直萦绕在心头的焦虑感」；「为什么停更这么久？因为这是一个狗屎的时代」。</p>
+        </article>
+
+        <article class="kernel-card reveal" style="--d:.06s">
+          <div class="kernel-head"><span class="kernel-no">06</span><h3>孝顺而疲惫的儿子</h3></div>
+          <p>他对母亲的感情是全文最复杂的一笔：给她买衣服、带她看病、每月打生活费、带她吃火锅、陪她逛超市；又被她的情绪（哭诉、咒骂、以头抢地、要断绝关系、在背后向亲戚诉苦）反复击伤。他懂得「她是受伤且无人可依的小鸟」，也忍不住反击。</p>
+          <ul>
+            <li>「我们三都不喜欢看春晚，全程没有人发表评论。这是一个分崩离析的除夕。」</li>
+            <li>「她对我的供给者情绪，与希望得到回报的希冀，导致她看见的都是亏欠她的。」</li>
+            <li>2026 年他仍在做的：开车接、送、垫钱、看病、听她说完。</li>
+          </ul>
+          <p style="margin-top:10px"><b>他不是不孝，他是一个在爱与边界之间反复学习的人。</b></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 CURVE ================= -->
+  <section id="curve" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">04 &mdash; WRITING CURVE</div>
+          <h2 class="sec-title">书写曲线：<em>篇数</em>与<em>字数</em></h2>
+        </div>
+        <p class="sec-desc">他不是一个匀速写作的人。2021 年写得最长，2025 年写得最勤；中间有两年，几乎只剩一页空白。点右上角切换「篇数 / 字数」。</p>
+      </div>
+
+      <div class="panel reveal">
+        <div class="chart-head">
+          <div class="chart-title"><b>2014 — 2026</b> &nbsp;·&nbsp; 每年留下的条目（按日期去重）</div>
+          <div class="seg" role="tablist" aria-label="切换曲线指标">
+            <button type="button" data-metric="entries" class="active">篇数</button>
+            <button type="button" data-metric="words">字数</button>
+          </div>
+        </div>
+        <div class="svg-scroll">
+          <svg id="curveSvg" class="chart-svg" viewBox="0 0 900 380" role="img" aria-label="2014 至 2026 年书写篇数或字数的曲线图"></svg>
+        </div>
+        <p id="curveNote" class="heat-note"></p>
+        <div class="legend" aria-hidden="true">
+          <span style="cursor:default"><i style="background:var(--gold)"></i>篇数 / 字数</span>
+          <span style="cursor:default"><i style="background:var(--faint)"></i>空白年份：2015—2017</span>
+          <span style="cursor:default"><i style="background:var(--faint)"></i>断笔：2021.8 → 2024.1</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05 HEATMAP ================= -->
+  <section id="heat" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">05 &mdash; HEATMAP</div>
+          <h2 class="sec-title">月历热力图：<em>他什么时候写</em></h2>
+        </div>
+        <p class="sec-desc">每一格是一个月。金色越亮，那个月留下的篇数越多。把鼠标停在格子上，能看到 2021 年的风暴、2024 年的回归，以及 2025 年几乎月月满格。</p>
+      </div>
+
+      <div class="panel reveal">
+        <div class="heat-wrap">
+          <div id="heatGrid" class="heat-grid" role="img" aria-label="2014 至 2026 年逐月篇数热力图"></div>
+        </div>
+        <div class="heat-legend">
+          <span>少</span><span class="swatches" id="heatSwatches"></span><span>多</span>
+        </div>
+        <p class="heat-note">
+          <b>2021 年 2—8 月</b> 是整张图最浓的一段（每月 16—31 篇）：耳疾、扬州、毕业、恋爱，都在写。
+          <b>2025 年</b> 几乎每月 22—29 篇，只有 12 月掉到 12 篇，四妹开始「不在身边的日子」。
+          <b>2024 年 1—7 月</b> 稀薄，8 月之后重新亮起来。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 06 PEOPLE / WORDS ================= -->
+  <section id="people" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">06 &mdash; NAMES IN HIS SENTENCES</div>
+          <h2 class="sec-title">谁，<em>住在他的句子里</em></h2>
+        </div>
+        <p class="sec-desc">一个人反复写下的名字，就是他心里的地址簿。四妹、母亲、言、行健、忠太……点击下图的图例，可以单独看某一条线。</p>
+      </div>
+
+      <div class="people-grid">
+        <div class="panel reveal">
+          <div class="chart-head">
+            <div class="chart-title"><b>2019 — 2026</b> &nbsp;·&nbsp; 四个人被提及的次数</div>
+          </div>
+          <div class="svg-scroll">
+            <svg id="peopleSvg" class="chart-svg" viewBox="0 0 900 340" role="img" aria-label="2019 至 2026 年四妹、母亲、行健、忠太被提及次数折线图"></svg>
+          </div>
+          <div class="legend" id="peopleLegend">
+            <span data-key="simei"><i style="background:var(--rose)"></i>四妹</span>
+            <span data-key="muqin"><i style="background:var(--gold)"></i>母亲</span>
+            <span data-key="xingjian"><i style="background:var(--blue)"></i>行健</span>
+            <span data-key="zhongtai"><i style="background:var(--teal)"></i>忠太</span>
+          </div>
+          <p class="heat-note">2019—2021：忠太与行健先出现，四妹还没到来；2022—2023：四条线一起归零；2024 年起，四妹成为最高的一条线。2025 年忠太 17 次、行健 15 次，两条线还在；到 2026 年，行健仍被记着 12 次，忠太只剩 1 次。</p>
+        </div>
+
+        <div class="panel reveal" style="--d:.12s">
+          <div class="chart-head">
+            <div class="chart-title"><b>词频</b> &nbsp;·&nbsp; 出现最多的 15 个词</div>
+          </div>
+          <div id="freqList" class="freq-list"></div>
+          <p class="freq-note">统计基于 README 正文全文。「言」的 105 次为 2020—2021 年间的近似去噪计数。</p>
+          <table class="word-table" aria-label="正文高频词与出现次数">
+            <tr><td>四妹</td><td>188</td><td>母亲</td><td>101</td></tr>
+            <tr><td>梦</td><td>101</td><td>意义</td><td>94</td></tr>
+            <tr><td>云</td><td>61</td><td>忠太</td><td>56</td></tr>
+            <tr><td>行健</td><td>54</td><td>大太阳天</td><td>48</td></tr>
+            <tr><td>夕阳</td><td>41</td><td>奶奶</td><td>38</td></tr>
+            <tr><td>月亮</td><td>31</td><td>啪啪哲</td><td>30</td></tr>
+            <tr><td>股</td><td>26</td><td>哭</td><td>23</td></tr>
+            <tr><td>孤独</td><td>21</td><td>AI</td><td>15</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 07 NETWORK ================= -->
+  <section id="network" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">07 &mdash; RELATIONSHIP CONSTELLATION</div>
+          <h2 class="sec-title">关系星图：<em>谁在他的引力里</em></h2>
+        </div>
+        <p class="sec-desc">中心是柯摩；离得越近、圆越大，是在他笔下出现得越多的人。实线是牵挂，虚线是曾经与告别，红色虚线是四妹与母亲之间那道微妙的张力。把鼠标放到任意一个名字上，读一读他们。</p>
+      </div>
+
+      <div class="panel reveal">
+        <div class="net-box">
+          <div class="net-wrap">
+            <svg id="networkSvg" viewBox="0 0 920 660" role="img" aria-label="柯摩与重要他人的关系星图"></svg>
+          </div>
+          <div class="net-legend">
+            <span><i style="background:var(--rose)"></i>爱意 / 伴侣</span>
+            <span><i style="background:var(--gold)"></i>家人</span>
+            <span><i style="background:var(--blue)"></i>朋友</span>
+            <span><i style="background:var(--muted)"></i>曾经与告别</span>
+            <span style="color:var(--faint)">连线粗细 ≈ 被提及次数</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 08 BIOS ================= -->
+  <section id="bios" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">08 &mdash; THE PEOPLE, IN DETAIL</div>
+          <h2 class="sec-title">关系志：<em>他们各自的场景</em></h2>
+        </div>
+        <p class="sec-desc">星图里是一个个名字，这里是被他记下来的具体场景：生日、枇杷、水煮菜、山路、宜家、医院的深夜。他几乎给每个人都留了一个画面。</p>
+      </div>
+
+      <div class="bio-grid">
+        <article class="bio-card tag-love reveal">
+          <span class="tag">伴侣 · 现为未婚妻</span><span class="count">188 次</span>
+          <h4>四妹</h4>
+          <p>2022 年前后认识、2023 年在一起，三年多；<b>2026 年 12 月已在看 2027 年 4 月的婚礼场地，倾向金鸡湖游轮婚礼</b>。她是他日记里出现最多的人。</p>
+          <p>他记她的生日（10.15）、她爱吃的枇杷、她的水煮菜、她拔牙挂水、她找工作被鸽、她买车着魔、她的穿搭视频、她的近视手术愿望。两人会为「出门吗」「精致」「钱」争吵，也会在夜里看投影、在雨里骑单车。她与母亲关系紧张是他最大的现实难题之一；2025 年起两人有一段分开的时间，2026 年一起搬进新家。</p>
+        </article>
+
+        <article class="bio-card tag-family reveal" style="--d:.05s">
+          <span class="tag">家人 · 最深的爱与最痛的伤</span><span class="count">101 次</span>
+          <h4>母亲</h4>
+          <p>最深的爱与最痛的伤来自同一个人。给他买衣服、带她看病、每月打生活费，也在情绪里反复被击伤；2023 年住院、2026 年重病，三年检验报告被他用 AI 做成健康数据分析预测平台。</p>
+          <p>他正在学着「给钱、少争、保持距离」。</p>
+        </article>
+
+        <article class="bio-card tag-family reveal">
+          <span class="tag">家人</span><span class="count">44 次</span>
+          <h4>父亲</h4>
+          <p>少言、爱麻将、打零工、腰伤、贲门失弛缓；父子话不多，但他在 2025 年生日第一次觉得「真正意义上的一家人一起过生日」。</p>
+        </article>
+
+        <article class="bio-card tag-family reveal" style="--d:.05s">
+          <span class="tag">家人</span><span class="count">38 次</span>
+          <h4>奶奶</h4>
+          <p>童年竹床、纸扇、满天星、门前的板凳乘凉；2025—2026 年她住院、白内障、骨头伤；她的一句「不要跟你母亲一般计较」是家里最明白的话。</p>
+        </article>
+
+        <article class="bio-card tag-friend reveal">
+          <span class="tag">高中最好的朋友</span><span class="count">54 次</span>
+          <h4>行健</h4>
+          <p>一起去宜家、聊股票/创业/婚姻、每年见面；2025 年他公司做拼豆、2026 年得了抑郁症。作者在 2026.5.27 只写下「不知道该如何是好」，却把这件事郑重地记了下来。</p>
+        </article>
+
+        <article class="bio-card tag-friend reveal" style="--d:.05s">
+          <span class="tag">研究生/大学好友 · 交易伙伴</span><span class="count">56 次</span>
+          <h4>忠太</h4>
+          <p>爷爷去世（2025.2）、裸辞、婚姻、股 X 行动；两人是彼此的精神战友，也是「stockings」暗号的另一端。</p>
+        </article>
+
+        <article class="bio-card tag-friend reveal">
+          <span class="tag">老友</span><span class="count">23 次</span>
+          <h4>昆仑（袁昆仑）</h4>
+          <p>老友、大乱斗、火锅、比赛；那句「拟滴命子——袁昆仑十年前如是说」是少年气的残留。</p>
+        </article>
+
+        <article class="bio-card tag-friend reveal" style="--d:.05s">
+          <span class="tag">游戏搭子 · 同事 · 医生 · 发小 · 亲戚</span>
+          <h4>啪啪哲 / 王总 / 曹阳 / 子修 / 家珠 / 老武 / 老姑一家 / 大姑一家 / 舅舅与超哥</h4>
+          <p>分别对应游戏搭子、领导/同事、医生朋友、老家发小、儿时玩伴、亲戚网络。几乎每个人都被他记下过一个具体的场景——从连夜带他去扬州看病，到一起走几十公里山路采风。</p>
+        </article>
+
+        <article class="bio-card tag-gone reveal full-span">
+          <span class="tag">离开的人</span>
+          <h4>大黄 · 老黄 · 以及陆续传来的告别</h4>
+          <p>大黄（2020.8.15 去世）、老黄（干爹，2024.7 去世）——以及朋友圈里陆续传来的亲人离去（忠太的爷爷、啪啪哲的外公），每一次死亡，都让他「更清晰看见了时间的尽头」。</p>
+          <span class="q-line"><b>他的关系模式：</b>对人极其细心、慷慨，愿意当工具人，但很少主动开口索取。他长期把自己放在「倾听者」的位置——所以那句「大家都被卷进了社会的波涛，从前的事情根本就无暇回忆了。想起来真是遗憾啊」格外扎心。</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 09 TENSION ================= -->
+  <section id="tension" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">09 &mdash; TENSIONS</div>
+          <h2 class="sec-title">他始终，<em>同时住在两端</em></h2>
+        </div>
+        <p class="sec-desc">六组贯穿十二年的张力。最动人的地方，不是他选了哪一端，而是他从来没有真正放弃其中任何一端。</p>
+      </div>
+
+      <div class="tension-grid">
+        <article class="tension reveal">
+          <div class="pair"><span class="a">记录</span><span class="vs">VS</span><span class="b">枯竭</span></div>
+          <div class="voices">
+            <span><b>写</b>「执笔记录一切便是意义。」</span>
+            <span><b>不写</b>「不想记录，不想发图，不想思考。」「有些话不需要思考」</span>
+          </div>
+          <div class="closing">他停了 28 个月，又回来了；回来之后，比从前写得多。</div>
+        </article>
+
+        <article class="tension reveal" style="--d:.06s">
+          <div class="pair"><span class="a">平凡</span><span class="vs">VS</span><span class="b">非凡</span></div>
+          <div class="voices">
+            <span><b>非凡</b>「我想成为被选召的孩子，庸常只是伪装。」</span>
+            <span><b>平凡</b>「普通，庸常，麻瓜式人生。」「我比不了任何人。」</span>
+          </div>
+          <div class="closing">他既觉得「麻瓜式人生」难以忍受，又用最普通的事把生活填满。</div>
+        </article>
+
+        <article class="tension reveal" style="--d:.12s">
+          <div class="pair"><span class="a">爱</span><span class="vs">VS</span><span class="b">伤</span></div>
+          <div class="voices">
+            <span><b>爱</b>爱母亲、爱四妹、爱朋友；给她买衣服、带她看病、每月打生活费、带她吃火锅。</span>
+            <span><b>伤</b>与母亲争吵、与四妹吵架、在关系里敏感退缩；被哭诉、咒骂、以头抢地反复击伤。</span>
+          </div>
+          <div class="closing">「此刻的母亲就像受伤且无人可依的小鸟。」他不是不孝，他在爱与边界之间反复学习。</div>
+        </article>
+
+        <article class="tension reveal">
+          <div class="pair"><span class="a">挽留</span><span class="vs">VS</span><span class="b">告别</span></div>
+          <div class="voices">
+            <span><b>挽留</b>「凝固的真心」「happy N days」「去年今日」。</span>
+            <span><b>告别</b>「日子在加速」「不断失去」「故人陆续凋零」。</span>
+          </div>
+          <div class="closing">他一边给每个瞬间盖邮戳，一边清醒地看着河流带走一切。</div>
+        </article>
+
+        <article class="tension reveal" style="--d:.06s">
+          <div class="pair"><span class="a">技术理性</span><span class="vs">VS</span><span class="b">诗意</span></div>
+          <div class="voices">
+            <span><b>理性</b>写代码、做自动化、讲「审美、设计、感知 + AI」。</span>
+            <span><b>诗意</b>看云、夜骑、吹口琴、读《卡拉马佐夫兄弟》、「人生亦如诗」。</span>
+          </div>
+          <div class="closing">他把 Claude Code 和口琴、《月亮》放在同一个人生里，并不觉得矛盾。</div>
+        </article>
+
+        <article class="tension reveal" style="--d:.12s">
+          <div class="pair"><span class="a">自嘲</span><span class="vs">VS</span><span class="b">自尊</span></div>
+          <div class="voices">
+            <span><b>自嘲</b>「泪目」「煞笔」「我大概就这样了」。</span>
+            <span><b>自尊</b>「我至今还在与众不同的路上。」「如果别人走上我的道路，才会知道什么叫苦难」。</span>
+          </div>
+          <div class="closing">他的玩笑通常朝自己开；他的骄傲，只对时间说。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 10 WORK & INTELLECT ================= -->
+  <section id="work" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">10 &mdash; WORK &amp; INTELLECT</div>
+          <h2 class="sec-title">工作、AI、行情<br>与<em>学习清单</em></h2>
+        </div>
+        <p class="sec-desc">他是「一个把生活当项目管理的人」：写代码、做自动化、记版本、盯行情、列清单。理性是他安放情绪的容器。</p>
+      </div>
+
+      <div class="work-grid">
+        <article class="work-card reveal">
+          <div class="k">01 · 单位</div>
+          <h4>华为 · 智能汽车解决方案（车控）</h4>
+          <p>约 2022 年入职至今，经历 VOS 切换、RTE 预校验、平台切换、年会的「主持人」（2025 年会抽中大奖）、绩效 B、年终奖沟通、续签焦虑；核心角色是「工具人/效率工具组」。</p>
+          <p>做 DBC 自动化、SHD 诊断路由、用 AI 重构工作流，被认可也被告诫「上面只关注纸面数据」。</p>
+        </article>
+
+        <article class="work-card reveal" style="--d:.05s">
+          <div class="k">02 · AI</div>
+          <h4>最早用上的那批人，也是最清醒的那一批</h4>
+          <p>2024 年底已在日记里写「有时候看到 AI 的迅速发展，我在想，功能被取代，是否会让我的自我意识有更高的占比」；2025 年 12 月起「疯狂用起来」，偷偷在公司装 Claude Code（「应该是最早用上的那批人」），2026 年已把 flomo → MCP → GitHub 全链路自动化。</p>
+          <p>他判断：人类在 AI 时代的差异在<b>审美、设计、感知、知识面与对 AI 的驾驭</b>。这恰好是他自己长期积累的东西。</p>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="k">03 · 投资</div>
+          <h4>另一座「修行」与自我证明的战场</h4>
+          <p>从 2012/2013 年的「14 年」开始接触市场，A 股为主，兼看美股与指数（英伟达、纳斯达克、标普、长鑫等）；与行健、忠太有「stockings」/「股 X 行动」的长期暗号交流。</p>
+          <p>2025—2026 年经历大回撤（「连续一个月的爆亏」），直到 2026.11.9 写下「从航院到华为 14 年……终于翻过了山」。</p>
+        </article>
+
+        <article class="work-card reveal" style="--d:.05s">
+          <div class="k">04 · 学习清单</div>
+          <h4>把生活当项目来管</h4>
+          <ul>
+            <li>日语（标日）、口琴（半音阶，曲目《月亮》《secret base》《送别》）</li>
+            <li>摄影与剪辑（Pocket3、DaVinci、Insta360）、机器学习（吴恩达）</li>
+            <li>神经科学（2024 年计划）、一千页小说（《卡拉马佐夫兄弟》）</li>
+            <li>东野圭吾 / 阿加莎 / 村上春树、B 站知识区、写作工具</li>
+          </ul>
+          <p style="margin-top:10px">打卡、分类、归档、索引、时间轴、版本号（「租房完全分析 1.0」「第四章·生活维护任务清单」）。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 11 LIFE & LANGUAGE ================= -->
+  <section id="life" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">11 &mdash; AESTHETICS, LANGUAGE &amp; LIFE</div>
+          <h2 class="sec-title">他的<em>天气</em>、口味<br>与<em>语言指纹</em></h2>
+        </div>
+        <p class="sec-desc">「大太阳天！」是他的勋章。云、夕阳、月亮、烧烤与深夜的风，是他的生活语法；「我还是我吗？」是他在语法里留的空格。</p>
+      </div>
+
+      <div class="fact-grid">
+        <div class="fact-card reveal">
+          <div class="k">Weather · 天气</div>
+          <h4>第一抒情器官</h4>
+          <p>写了 <b>48 次</b>「大太阳天！」（连同「大太阳」共 60 次），是他的勋章与仪式；<b>云</b> 61 次、<b>夕阳</b> 41 次、<b>月亮</b> 31 次，还有星空、风、雨、雪、台风、超级月亮、血月、流星雨——他靠天空确认自己在活着。</p>
+        </div>
+        <div class="fact-card reveal" style="--d:.05s">
+          <div class="k">Body · 运动</div>
+          <h4>夜骑、爬山与身体的警报</h4>
+          <p>夜骑（环尹山湖、独墅湖、金鸡湖）、羽毛球、跑步、健身、爬山（穹窿山、天平山、大阳山）、游泳、跳绳；2025 年起认真记运动日历。身体也警告他：腰伤、拔牙、肚子、体重、眼疲劳。</p>
+        </div>
+        <div class="fact-card reveal">
+          <div class="k">Harmonica · 口琴</div>
+          <h4>自我救赎的乐器</h4>
+          <p>从 2019 年冬天在庭院练《月亮》开始，曲目包括《月亮》《secret base》《送别》。它是他对抗耳鸣、对抗沉默的方式，也是「坚持我的口琴」这句纲领里最具体的那一件。</p>
+        </div>
+        <div class="fact-card reveal" style="--d:.05s">
+          <div class="k">Food · 吃</div>
+          <h4>「大太阳天！+ 烧烤 + 深夜 + 风吹」</h4>
+          <p>烧烤（近乎圣餐）、火锅、榴莲、面/泡面、蛋饼、萨莉亚/必胜客、牛蛙、小龙虾、酸汤、炒酸奶、冻柠茶、大排档。这是他幸福的标准配方。</p>
+        </div>
+      </div>
+
+      <div class="life-grid" style="margin-top:16px">
+        <div class="life-card reveal">
+          <div class="k">Screen &amp; Sound</div>
+          <div class="v" style="font-size:14px">
+            动画：EVA、进击的巨人、命运石之门、秒速五厘米、你的名字、龙与虎、无头骑士异闻录、鬼灭、Re0、紫罗兰永恒花园、咒术回战、奥特曼、柯南、龙珠。<br>
+            剧集：《唐诡》《暗黑》《怪奇物语》《老舅》《蜜语记》《长安的荔枝》《棋士》《借命而生》《一生悬命》《南部档案》。<br>
+            游戏：英雄联盟（LPL/TES/BLG/IG 的十年粉）、吃鸡、黑神话·悟空、GTA、大乱斗、三角洲。<br>
+            音乐：ZARD / 泉水姐姐、Last Christmas、华语老歌、古典（巴赫、马勒、布鲁克纳）、动漫 OST。
+          </div>
+        </div>
+        <div class="life-card reveal" style="--d:.06s">
+          <div class="k">Rituals · 仪式感</div>
+          <div class="v" style="font-size:14px">
+            happy 100 / 200 / 300 / 600 / 666 / 700 / 777 / 800 / 900 / 1000 days；跨年从人海中跑向零点的 B 站；生日点一支「虚空蜡烛」；flomo 标签 <b>#凝固的真心</b>；英文用 𝓕𝓻𝓪𝓴𝓽𝓾𝓻 花体写重要日子；用 emoji 做状态标示，用括号里的旁白自嘲；把每一天写成可被搜索的条目。
+          </div>
+        </div>
+        <div class="life-card reveal" style="--d:.12s">
+          <div class="k">Hands · 手上的工具</div>
+          <div class="v">口琴（《月亮》《secret base》）· 摄影（Pocket3 / Insta360）· 剪辑（DaVinci）· 代码（Claude Code / MCP）· 一把干净的椅子。<b>「房子不重要，我只需要这一隅天地。」</b></div>
+        </div>
+        <div class="life-card reveal" style="--d:.18s">
+          <div class="k">Catchphrases · 口头禅</div>
+          <div class="v" style="font-size:14px">
+            <div class="chips">
+              <span class="chip gold">大太阳天！</span><span class="chip gold">泪目</span><span class="chip gold">雀食</span>
+              <span class="chip gold">不置可否</span><span class="chip gold">不知为何</span><span class="chip gold">煞笔</span>
+              <span class="chip gold">他妈的</span><span class="chip gold">顶级</span><span class="chip gold">day 1</span>
+              <span class="chip gold">happy N days</span><span class="chip gold">我还是我吗？</span>
+              <span class="chip gold">人生到处知何似</span><span class="chip gold">海的那边是敌人</span>
+              <span class="chip gold">I've put a spell over you</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card reveal" style="margin-top:16px">
+        <div class="k">Style · 语言指纹</div>
+        <h4>日期标题 + 现场速写 + 意识流议论</h4>
+        <p>擅长把一次散步写成地理志，把一顿饭写成人物志，把一次争吵写成社会观察。句子有自嘲的幽默（「大太阳天！」「泪目」），也有突然沉下去的严肃（「我们把在黑暗中跳舞的心脏叫月亮」）。排版癖：重要日子用 𝓕𝓻𝓪𝓴𝓽𝓾𝓻 花体，喜欢用「——」和「？」作为思考的刹车。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 12 CONCLUSION & DATA ================= -->
+  <section id="conclusion" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-kicker">12 &mdash; CONCLUSION &amp; DATA CARD</div>
+          <h2 class="sec-title">我对这个人的<em>理解</em></h2>
+        </div>
+        <p class="sec-desc">读完 855 篇之后，最想说的话、两个问题的答案，以及每一条可以核对的数据。</p>
+      </div>
+
+      <p class="conclusion-lead reveal"><b>他是一个把「记录」当作存在证明的人，也是一个长期低估自己「普通生活」密度的人。</b></p>
+
+      <div class="concl-list">
+        <div class="concl-item reveal">
+          <div class="card-no">01</div>
+          <div>
+            <h4>他真正害怕的不是失败，是遗忘与不被看见</h4>
+            <p>怕日子白过、怕记忆消失、怕自己变成「曾经讨厌的那种人」、怕成为「一个无尽无聊的生物体」。</p>
+          </div>
+        </div>
+        <div class="concl-item reveal">
+          <div class="card-no">02</div>
+          <div>
+            <h4>他真正的天赋不是写代码，也不是炒股，而是感受力与结构感</h4>
+            <p>他能在一朵云、一条马路、一场饭局里辨出命运，并把它安放进一个有时间轴、有索引、有版本的系统里。</p>
+          </div>
+        </div>
+        <div class="concl-item reveal">
+          <div class="card-no">03</div>
+          <div>
+            <h4>三处最深的伤，之后仍是很大的坚韧</h4>
+            <p><b>2010 年前后的家庭/情感旧事</b>（「一切始于那年夏天」「那件事都过去 16 年了」）、<b>2021 年耳聋与言的分手</b>、<b>2023 年母亲住院与 2023 整年的崩塌</b>。这三处伤之后，他仍然在 2024 年回到书写，在 2025 年日更，在 2026 年搬进新家、做出 AI 自动化、赢下「14 年的那座山」。</p>
+          </div>
+        </div>
+        <div class="concl-item reveal">
+          <div class="card-no">04</div>
+          <div>
+            <h4>从「靠记录对抗虚无」到「靠生活本身承接记录」</h4>
+            <p>2026 年他开始大量记身体、记四妹的近视手术、记母亲住院、记搬家后的网线、记新家的投影和窗帘——这些不是「非凡的碎片」，而是生活本来的质地。他已经在学。而 2026.12.27 那篇给出了最新证据：他会用一下午加一晚上，让 AI 把母亲三年的检验报告变成一座「健康数据分析平台」；会与四妹在风里看完婚礼场地后说「找到了最佳解」。<b>技术最终被他用来做两件事：留住记忆，照顾爱的人。</b></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-q reveal">
+        <div class="q-card">
+          <div class="q-ask">「我还是我吗？」</div>
+          <div class="q-ans"><b>是。</b>从 2014 年蜡烛下方的那个少年，到 2026 年在 AI 里给生活装索引的人，内核一直是「想认真活、认真爱、认真记住」。</div>
+        </div>
+        <div class="q-card">
+          <div class="q-ask">「意义在哪里？」</div>
+          <div class="q-ans">他自己 2024 年给过答案：<b>「执笔记录一切便是意义。」</b>而 2026 年的他正在补充后半句：<b>「记录之后，还要去爱具体的人、去筹备一场四月的婚礼、去告别一颗痣、去把母亲的检验报告读成一本可以照看的书。」</b></div>
+        </div>
+      </div>
+
+      <div class="sec-head reveal" style="margin-top:64px">
+        <div>
+          <div class="sec-kicker">APPENDIX &mdash; DATA CARD</div>
+          <h2 class="sec-title">附：<em>数据卡</em></h2>
+        </div>
+        <p class="sec-desc">所有数字来自 README 全文与按日期去重的图表统计，两套口径的不同已在页脚说明。</p>
+      </div>
+
+      <div class="data-grid">
+        <div class="fact-card reveal"><h4>时间跨度</h4><p>2014.3.12 — 2026.12.27（12 年）；共 91 次提交。</p></div>
+        <div class="fact-card reveal"><h4>体量</h4><p>855 篇（含「再回首」331 篇）· 180,330 字 · 279 张配图 · 存档 6,468 行。</p></div>
+        <div class="fact-card reveal"><h4>年份分布</h4><p>2014 年 1、2018 年 2、2019 年 85、2020 年 73、2021 年 170、2022 年 1、2023 年 1、2024 年 133、2025 年 288、2026 年 105（徽章计 855 篇，含跨日合并条目）。</p></div>
+        <div class="fact-card reveal"><h4>断笔记录</h4><p>2021.8.16 → 2022.2.5 → 2023.8.31 → 2024.1.4；2024.8 后恢复，2025 年日更。</p></div>
+        <div class="fact-card reveal"><h4>情感主线</h4><p>言（2020.10—2021.8）、四妹（2022 至今，2027.4 婚礼筹备中）、母亲（贯穿始终）、行健/忠太/昆仑（兄弟线）。</p></div>
+        <div class="fact-card reveal"><h4>关键身份锚点</h4><p>华为·车控（约 2022 至今）、苏州大学计算机硕士（2019—2021/22）、枞阳人、「柯摩」。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 13 LETTER ================= -->
+  <section id="letter" class="section">
+    <div class="wrap">
+      <div class="letter reveal">
+        <p class="big-q">「我还是我吗？」<br>「意义，<em>在哪里？</em>」</p>
+        <div class="by">—— 柯摩，2018 &amp; 2024</div>
+
+        <div class="sec-kicker" style="justify-content:center;margin:44px 0 8px">附注 &nbsp;·&nbsp; 可以对自己温柔一点的三件事</div>
+
+        <div class="notes">
+          <div class="note-card reveal">
+            <div class="no">01</div>
+            <h4>你不是「工具人」，你是「连接器」</h4>
+            <p>朋友、四妹、母亲都在你的记录里活着；你写下的每一句「某年某月某日」都是你为别人留的一盏灯。偶尔也让人来照照你——<b>把「我今天很累」发给一个人，而不是只写给文档</b>。</p>
+          </div>
+          <div class="note-card reveal" style="--d:.08s">
+            <div class="no">02</div>
+            <h4>不必用「非凡」来为平凡签发通行证</h4>
+            <p>你写「大太阳天！」写了 48 次，写「云」61 次，写「四妹」188 次——这些已经是最结实、最不可替代的东西。普通不是你的敌人，遗忘才是；而你已经在打败遗忘。</p>
+          </div>
+          <div class="note-card reveal" style="--d:.16s">
+            <div class="no">03</div>
+            <h4>对母亲、四妹、工作、行情与 AI，练习「有限参与」</h4>
+            <p>你早就知道「不回答不代表不搭理」「我要减少活动了」「我要打破这一切」；你不是要断掉爱，是要留一点力气给自己——你的腰、你的牙、你的眼睛、你的口琴、你的第一千页小说，还有你的下一场大太阳天。</p>
+          </div>
+        </div>
+
+        <div class="sign">
+          你是被很多细节填满的人。<br>愿这些细节，终有一天也能回头温暖你。
+          <span class="spell">Spell · I've put a spell over you · 2014—2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <div>数据来源：<b>README.md</b>（2014.3.12 — 2026.12.27）· 855 篇 · 180,330 字 · 279 张配图 · 91 次提交</div>
+    <div>图表按日期去重统计（约 853 条，跨日条目合并计数）· 字体：思源宋体 Source Han Serif SC · 画像生成于 2026.12.27</div>
+  </div>
+</footer>
+
+<div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
