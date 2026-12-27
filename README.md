@@ -65,19 +65,22 @@ Spell 是一本从 2022 年 2 月 5 日写下的第一句「什么都没有」�
 
 <table>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/flomo-dark.svg"><img src="docs/images/features/flomo-light.svg" width="390" alt="flomo 笔记一键同步到 README.md 的示意动画"></picture><br><b>flomo 同步</b>：以 `#凝固的真心` 为唯一入口，读取最新日记，转写为 GitHub Markdown 并自动提交，保持时间顺序与配图完整。</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/archive-dark.svg"><img src="docs/images/features/archive-light.svg" width="390" alt="2022 至 2026 年日记时间轴与提交热度示意动画"></picture><br><b>五年时光轴</b>：2022–2026 共 523 个日期标题、90,067 字按年份倒序排列，打开一个文件就能从头读到今天。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/flomo-dark.svg?v=2"><img src="docs/images/features/flomo-light.svg?v=2" width="390" alt="在 flomo 选中最新一条 #凝固的真心 日记，点击同步后自动转写进 README.md 并 git commit"></picture><br><b>flomo 同步</b>：以 `#凝固的真心` 为唯一入口，读取最新日记，转写为 GitHub Markdown 并自动提交，保持时间顺序与配图完整。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/archive-dark.svg?v=2"><img src="docs/images/features/archive-light.svg?v=2" width="390" alt="时间轴点击 2025 / 2026 年份，热力图高亮并切换年度统计与月度书写趋势曲线"></picture><br><b>五年时光轴</b>：2022–2026 共 523 个日期标题、90,067 字按年份倒序排列，打开一个文件就能从头读到今天。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/gallery-dark.svg"><img src="docs/images/features/gallery-light.svg" width="390" alt="日记配图自动上传图床并插入正文的示意动画"></picture><br><b>图文并茂</b>：55 张旅行、街景与日常照片统一托管在图床，正文直接以图链呈现，不再占用仓库二进制体积。</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/quotes-dark.svg"><img src="docs/images/features/quotes-light.svg" width="390" alt="绝句.md 摘录卡片的示意动画"></picture><br><b>绝句摘录</b>：[绝句.md](绝句.md) 单独收拢诗句、歌词与书评摘抄，在日记之外留一页安静的引文。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/gallery-dark.svg?v=2"><img src="docs/images/features/gallery-light.svg?v=2" width="390" alt="点击空位上传配图，进度条走完后自动生成图床链接并插入日记正文"></picture><br><b>图文并茂</b>：55 张旅行、街景与日常照片统一托管在图床，正文直接以图链呈现，不再占用仓库二进制体积。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/quotes-dark.svg?v=2"><img src="docs/images/features/quotes-light.svg?v=2" width="390" alt="在绝句.md 摘录卡片中点击换一句，引文切换、计数器更新，再点击复制摘录"></picture><br><b>绝句摘录</b>：[绝句.md](绝句.md) 单独收拢诗句、歌词与书评摘抄，在日记之外留一页安静的引文。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/sports-dark.svg"><img src="docs/images/features/sports-light.svg" width="390" alt="运动日记星座月度打卡表的示意动画"></picture><br><b>运动打卡</b>：[运动日记.md](运动日记.md) 用星座与日历网格记录完成度，🌠 / ★ / 🌟 三档标记一目了然。</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/search-dark.svg"><img src="docs/images/features/search-light.svg" width="390" alt="搜索大太阳天并列出匹配日期的示意动画"></picture><br><b>全文检索</b>：所有条目以日期为标题纯文本存放，GitHub 内搜索或本地 grep 都能即时定位「大太阳天！」这样的反复出现的句子。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/sports-dark.svg?v=2"><img src="docs/images/features/sports-light.svg?v=2" width="390" alt="运动日记日历上依次点击日期打卡点亮星标，右侧完成度与力量、有氧、拉伸进度条更新"></picture><br><b>运动打卡</b>：[运动日记.md](运动日记.md) 用星座与日历网格记录完成度，🌠 / ★ / 🌟 三档标记一目了然。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/search-dark.svg?v=2"><img src="docs/images/features/search-light.svg?v=2" width="390" alt="搜索框输入大太阳天，逐条列出匹配日记并选中第二条"></picture><br><b>全文检索</b>：所有条目以日期为标题纯文本存放，GitHub 内搜索或本地 grep 都能即时定位「大太阳天！」这样的反复出现的句子。</td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ai-dark.svg"><img src="docs/images/features/ai-light.svg" width="806" alt="一句话让 AI 通过 flomo MCP 上传图片、写入 README 并 git push 的示意动画"></picture><br><b>AI 一句话同步</b>：从 flomo 读取、找图床传图、转写 Markdown 到 git commit / push，全程只需一句自然语言指令，不必再手工维护仓库。</td>
+<td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ai-dark.svg?v=2"><img src="docs/images/features/ai-light.svg?v=2" width="806" alt="AI 客户端通过 flomo MCP 依次调用 flomo_fetch、upload_images、write_readme、git_push，右侧 README.md 出现新增内容与终端推送记录"></picture><br><b>AI 一句话同步</b>：从 flomo 读取、找图床传图、转写 Markdown 到 git commit / push，全程只需一句自然语言指令，不必再手工维护仓库。</td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ai-chat-dark.svg?v=2"><img src="docs/images/features/ai-chat-light.svg?v=2" width="806" alt="AI 客户端通过 flomo MCP 调用 get_daily_review、memo_search、mood_profile，右侧个人画像展示 2026 年 11 月情绪曲线、30 天心情色块与能量、专注、社交、睡眠四项画像"></picture><br><b>MCP 个人画像</b>：把 flomo 接入任意支持 MCP 的 AI 客户端，问一句「2026 年 11 月我的心情怎么样？」，就能回看那段时间的情绪曲线、心情色块、关键词与个人画像。</td>
 </tr>
 </table>
 
@@ -137,6 +140,7 @@ README.md 日记存档 ← git commit & push
 - [x] [绝句](绝句.md) 与 [运动日记](运动日记.md) 独立归档
 - [x] 深浅主题自适应 Logo、封面、特性动画与作者名片
 - [ ] 按年份拆分独立归档文件，降低单文件体积
+- [x] AI 对话演示：通过 flomo MCP 生成月度心情曲线与个人画像
 - [ ] 增加月度写作统计与关键词索引
 
 ## 🙏 致谢
