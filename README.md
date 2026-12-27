@@ -12,7 +12,7 @@
   <a href="运动日记.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/sports-inactive-dark.svg"><img src="docs/images/languages/sports-inactive-light.svg" alt="运动日记" height="32"></picture></a>
 </p>
 
-<a href="#-日记档案"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/website/zh-CN-dark.svg"><img src="docs/images/website/zh-CN-light.svg" alt="在线阅读 Spell 日记档案"></picture></a>
+<a href="https://workbuddy.link/p/uR5Z9R8IKwmtzv30zCX3oe" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/website/zh-CN-dark.svg"><img src="docs/images/website/zh-CN-light.svg" alt="在线阅读 Spell 日记档案（WorkBuddy 在线版）"></picture></a>
 
 [![最新记录](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E8%AE%B0%E5%BD%95-2026.12.27-4cc2ff?logo=github&logoColor=white)](https://github.com/ExcaliburEX/Spell/blob/main/README.md)
 [![日记篇数](https://img.shields.io/badge/%E6%97%A5%E8%AE%B0%E7%AF%87%E6%95%B0-855-2ea44f)](#-日记存档)
@@ -102,6 +102,7 @@ Spell 是一本从 2014 年 3 月 12 日写下的早年日记开始、一直更�
 | 文件 | 内容概览 |
 | --- | --- |
 | [README.md](README.md) | 仓库门面、项目说明与 2014–2026 全量日记存档（含再回首） |
+| [在线版 · 日记档案](https://workbuddy.link/p/uR5Z9R8IKwmtzv30zCX3oe) | WorkBuddy 在线阅读页：按年份浏览、全文搜索、深浅主题与随机重温 |
 | [绝句.md](绝句.md) | 诗句、台词、评论摘抄与私人喜欢的句子 |
 | [运动日记.md](运动日记.md) | 按星座与日历网格记录的运动完成度 |
 | [resources/logo.svg](resources/logo.svg) | Spell 点阵星芒标志 |
