@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="#spell"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-CN-active-dark.svg"><img src="docs/images/languages/zh-CN-active-light.svg" alt="简体中文" height="32"></picture></a>
-  <a href="绝句.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/jueju-inactive-dark.svg"><img src="docs/images/languages/jueju-inactive-light.svg" alt="绝句" height="32"></picture></a>
-  <a href="运动日记.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/sports-inactive-dark.svg"><img src="docs/images/languages/sports-inactive-light.svg" alt="运动日记" height="32"></picture></a>
+  <a href="绝句.md" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/jueju-inactive-dark.svg"><img src="docs/images/languages/jueju-inactive-light.svg" alt="绝句" height="32"></picture></a>
+  <a href="运动日记.md" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/sports-inactive-dark.svg"><img src="docs/images/languages/sports-inactive-light.svg" alt="运动日记" height="32"></picture></a>
 </p>
 
 <a href="https://workbuddy.link/p/uR5Z9R8IKwmtzv30zCX3oe" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/website/zh-CN-dark.svg"><img src="docs/images/website/zh-CN-light.svg" alt="在线阅读 Spell 日记档案（WorkBuddy 在线版）"></picture></a>
@@ -27,9 +27,9 @@
 <a href="#-star-趋势与认可"><img src="docs/images/badges/upstar-daily.svg" alt="Spell | Upstar" width="250" height="55"/></a>
 
 <p align="center">
-  <b>作者名片</b> · <a href="https://github.com/ExcaliburEX">@ExcaliburEX</a> · <a href="https://kemo.xyz">kemo.xyz</a>
+  <b>作者名片</b> · <a href="https://github.com/ExcaliburEX" target="_blank" rel="noopener noreferrer">@ExcaliburEX</a> · <a href="https://kemo.xyz" target="_blank" rel="noopener noreferrer">kemo.xyz</a>
   <br>
-  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg?v=5"><img src="docs/images/profile/card-light.svg?v=5" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
+  <a href="https://github.com/ExcaliburEX" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg?v=5"><img src="docs/images/profile/card-light.svg?v=5" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
 </p>
 
 [特性](#-特性) · [目录](#-目录) · [同步方式](#-同步方式) · [日记存档](#-日记存档) · [关于](#-关于)
@@ -58,7 +58,7 @@ Spell 是一本从 2014 年 3 月 12 日写下的早年日记开始、一直更�
 | 同步一条日记 | 复制正文、逐张传图、改写 Markdown、commit、push | 需要手动触发脚本与替换图链 | 一句话自动完成读取、转写与推送 |
 | 配图处理 | 逐张上传图床再回填链接 | 仍需人工介入 | 自动找图床上传并返回图链 |
 | 历史差异 | 逐条人工比对，容易漏记 | 依赖脚本规则 | 默认只对比并同步最新一条；需要时破例补齐历史差异 |
-| 归档形态 | 单文件容易遗漏与错序 | 依赖额外配置 | 全量时间轴（含再回首）+ [绝句](绝句.md) + [运动日记](运动日记.md) |
+| 归档形态 | 单文件容易遗漏与错序 | 依赖额外配置 | 全量时间轴（含再回首）+ <a href="绝句.md" target="_blank" rel="noopener noreferrer">绝句</a> + <a href="运动日记.md" target="_blank" rel="noopener noreferrer">运动日记</a> |
 | 深浅阅读 | 取决于平台主题 | 通常固定样式 | Logo、封面、特性演示与名片均自适应深浅色 |
 
 ## ✨ 特性
@@ -70,10 +70,10 @@ Spell 是一本从 2014 年 3 月 12 日写下的早年日记开始、一直更�
 </tr>
 <tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/gallery-dark.svg?v=2"><img src="docs/images/features/gallery-light.svg?v=2" width="390" alt="点击空位上传配图，进度条走完后自动生成图床链接并插入日记正文"></picture><br><b>图文并茂</b>：279 张旅行、街景与日常照片以图床与图源链接呈现，正文直接以图链展示，不再占用仓库二进制体积。</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/quotes-dark.svg?v=2"><img src="docs/images/features/quotes-light.svg?v=2" width="390" alt="在绝句.md 摘录卡片中点击换一句，引文切换、计数器更新，再点击复制摘录"></picture><br><b>绝句摘录</b>：[绝句.md](绝句.md) 单独收拢诗句、歌词与书评摘抄，在日记之外留一页安静的引文。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/quotes-dark.svg?v=2"><img src="docs/images/features/quotes-light.svg?v=2" width="390" alt="在绝句.md 摘录卡片中点击换一句，引文切换、计数器更新，再点击复制摘录"></picture><br><b>绝句摘录</b>：<a href="绝句.md" target="_blank" rel="noopener noreferrer">绝句.md</a> 单独收拢诗句、歌词与书评摘抄，在日记之外留一页安静的引文。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/sports-dark.svg?v=2"><img src="docs/images/features/sports-light.svg?v=2" width="390" alt="运动日记日历上依次点击日期打卡点亮星标，右侧完成度与力量、有氧、拉伸进度条更新"></picture><br><b>运动打卡</b>：[运动日记.md](运动日记.md) 用星座与日历网格记录完成度，🌠 / ★ / 🌟 三档标记一目了然。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/sports-dark.svg?v=2"><img src="docs/images/features/sports-light.svg?v=2" width="390" alt="运动日记日历上依次点击日期打卡点亮星标，右侧完成度与力量、有氧、拉伸进度条更新"></picture><br><b>运动打卡</b>：<a href="运动日记.md" target="_blank" rel="noopener noreferrer">运动日记.md</a> 用星座与日历网格记录完成度，🌠 / ★ / 🌟 三档标记一目了然。</td>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/search-dark.svg?v=2"><img src="docs/images/features/search-light.svg?v=2" width="390" alt="搜索框输入大太阳天，逐条列出匹配日记并选中第二条"></picture><br><b>全文检索</b>：所有条目以日期为标题纯文本存放，GitHub 内搜索或本地 grep 都能即时定位「大太阳天！」这样的反复出现的句子。</td>
 </tr>
 <tr>
@@ -101,12 +101,12 @@ Spell 是一本从 2014 年 3 月 12 日写下的早年日记开始、一直更�
 
 | 文件 | 内容概览 |
 | --- | --- |
-| [README.md](README.md) | 仓库门面、项目说明与 2014–2026 全量日记存档（含再回首） |
-| [在线版 · 日记档案](https://workbuddy.link/p/uR5Z9R8IKwmtzv30zCX3oe) | WorkBuddy 在线阅读页：按年份浏览、全文搜索、深浅主题与随机重温 |
-| [绝句.md](绝句.md) | 诗句、台词、评论摘抄与私人喜欢的句子 |
-| [运动日记.md](运动日记.md) | 按星座与日历网格记录的运动完成度 |
-| [resources/logo.svg](resources/logo.svg) | Spell 点阵星芒标志 |
-| [docs/images/](docs/images/) | 深浅自适应的封面、特性动画、作者名片与图表组件 |
+| <a href="README.md" target="_blank" rel="noopener noreferrer">README.md</a> | 仓库门面、项目说明与 2014–2026 全量日记存档（含再回首） |
+| <a href="https://workbuddy.link/p/uR5Z9R8IKwmtzv30zCX3oe" target="_blank" rel="noopener noreferrer">在线版 · 日记档案</a> | WorkBuddy 在线阅读页：按年份浏览、全文搜索、深浅主题与随机重温 |
+| <a href="绝句.md" target="_blank" rel="noopener noreferrer">绝句.md</a> | 诗句、台词、评论摘抄与私人喜欢的句子 |
+| <a href="运动日记.md" target="_blank" rel="noopener noreferrer">运动日记.md</a> | 按星座与日历网格记录的运动完成度 |
+| <a href="resources/logo.svg" target="_blank" rel="noopener noreferrer">resources/logo.svg</a> | Spell 点阵星芒标志 |
+| <a href="docs/images/" target="_blank" rel="noopener noreferrer">docs/images/</a> | 深浅自适应的封面、特性动画、作者名片与图表组件 |
 
 ## 🔄 同步方式
 
@@ -134,14 +134,14 @@ README.md 日记存档 ← git commit & push
 
 [![GitHub](https://img.shields.io/badge/GitHub-ExcaliburEX-181717?logo=github&logoColor=white)](https://github.com/ExcaliburEX) [![flomo](https://img.shields.io/badge/flomo-%E5%87%9D%E5%9B%BA%E7%9A%84%E7%9C%9F%E5%BF%83-00b41b)](https://flomoapp.com/) [![个人站点](https://img.shields.io/badge/Blog-kemo.xyz-2f80ed?logo=rss&logoColor=white)](https://kemo.xyz) [![坐标](https://img.shields.io/badge/%E5%9D%90%E6%A0%87-%E8%8B%8F%E5%B7%9E-8250df?logo=googlemaps&logoColor=white)](https://github.com/ExcaliburEX)
 
-这些文字主要写给自己，也欢迎在 [GitHub Issues](https://github.com/ExcaliburEX/Spell/issues) 留言，或在 flomo 里以同样的方式开始记录自己的生活。
+这些文字主要写给自己，也欢迎在 <a href="https://github.com/ExcaliburEX/Spell/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 留言，或在 flomo 里以同样的方式开始记录自己的生活。
 
 ## 🧭 路线图
 
 - [x] flomo `#凝固的真心` 日更同步与图链自动回填
 - [x] 2022–2026 flomo 主线日记与历史配图补齐
 - [x] 早年日记「再回首」迁入：2014、2018–2021 共 331 篇、213 张配图
-- [x] [绝句](绝句.md) 与 [运动日记](运动日记.md) 独立归档
+- [x] <a href="绝句.md" target="_blank" rel="noopener noreferrer">绝句</a> 与 <a href="运动日记.md" target="_blank" rel="noopener noreferrer">运动日记</a> 独立归档
 - [x] 深浅主题自适应 Logo、封面、特性动画与作者名片
 - [ ] 按年份拆分独立归档文件，降低单文件体积
 - [x] AI 对话演示：通过 flomo MCP 生成月度心情曲线与个人画像
@@ -151,26 +151,26 @@ README.md 日记存档 ← git commit & push
 
 | 项目 | 用途 |
 | --- | --- |
-| [flomo](https://flomoapp.com/) | 日常记录与 `#凝固的真心` 标签源 |
-| [GitHub](https://github.com/) | 日记托管、版本历史与在线阅读 |
-| [Daily-Plan-In-Graduate-Life](https://github.com/ExcaliburEX/Daily-Plan-In-Graduate-Life) | 「再回首」早年日记（2014–2021）来源 |
-| [pomf2.lain.la](https://pomf2.lain.la/) | 图片托管与图链生成 |
-| [Shields.io](https://shields.io/) | 徽章墙 |
-| [star-history](https://www.star-history.com/)、[Trendshift](https://trendshift.io/)、[OSS Insight](https://ossinsight.io/) | 数据可视化组件视觉参考 |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | README 版式、视觉节奏与动态 SVG 设计灵感 |
+| <a href="https://flomoapp.com/" target="_blank" rel="noopener noreferrer">flomo</a> | 日常记录与 `#凝固的真心` 标签源 |
+| <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> | 日记托管、版本历史与在线阅读 |
+| <a href="https://github.com/ExcaliburEX/Daily-Plan-In-Graduate-Life" target="_blank" rel="noopener noreferrer">Daily-Plan-In-Graduate-Life</a> | 「再回首」早年日记（2014–2021）来源 |
+| <a href="https://pomf2.lain.la/" target="_blank" rel="noopener noreferrer">pomf2.lain.la</a> | 图片托管与图链生成 |
+| <a href="https://shields.io/" target="_blank" rel="noopener noreferrer">Shields.io</a> | 徽章墙 |
+| <a href="https://www.star-history.com/" target="_blank" rel="noopener noreferrer">star-history</a>、<a href="https://trendshift.io/" target="_blank" rel="noopener noreferrer">Trendshift</a>、<a href="https://ossinsight.io/" target="_blank" rel="noopener noreferrer">OSS Insight</a> | 数据可视化组件视觉参考 |
+| <a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener noreferrer">Ray-lea/Argus</a> | README 版式、视觉节奏与动态 SVG 设计灵感 |
 
 ## ⭐ Star 趋势与认可
 
 如果某一段文字曾陪你度过一个普通日子，欢迎在 GitHub 点亮 Star。下面两张图表按 star-history 与 OSS Insight 的常见展示效果，使用本仓库真实 git 提交数据重绘（OSS Insight 挂件已于 2026 年 12 月停止服务）。
 
-<a href="https://www.star-history.com/#ExcaliburEX/Spell&Date">
+<a href="https://www.star-history.com/#ExcaliburEX/Spell&Date" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/charts/star-history-dark.svg">
     <img src="docs/images/charts/star-history-light.svg" width="800" alt="Spell 累计提交趋势（star-history 风格）">
   </picture>
 </a>
 
-<a href="https://github.com/ExcaliburEX/Spell/graphs/contributors" target="_blank" style="display: block" align="center">
+<a href="https://github.com/ExcaliburEX/Spell/graphs/contributors" target="_blank" style="display: block" align="center" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/charts/ossinsight-dark.svg">
     <img src="docs/images/charts/ossinsight-light.svg" width="655" alt="ExcaliburEX/Spell 仓库活跃度（OSS Insight 风格）">
@@ -179,7 +179,7 @@ README.md 日记存档 ← git commit & push
 
 ## 📄 许可证
 
-本仓库为个人日记归档，文字与图片版权归作者 [ExcaliburEX](https://github.com/ExcaliburEX) 所有，仅供个人记录与阅读；页面视觉组件参考 [Argus](https://github.com/Ray-lea/Argus) 的排版风格制作。
+本仓库为个人日记归档，文字与图片版权归作者 <a href="https://github.com/ExcaliburEX" target="_blank" rel="noopener noreferrer">ExcaliburEX</a> 所有，仅供个人记录与阅读；页面视觉组件参考 <a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener noreferrer">Argus</a> 的排版风格制作。
 
 <div align="center">
 <br>
@@ -4468,7 +4468,7 @@ https://github.com/user-attachments/assets/e2d0995d-c841-4755-8486-611cb203b16e
 ## 2021.5.12
 
 <font face="Noto Serif SC">&emsp;&emsp;11号，行健到访，上午说来，下午就到了。算起来已经有五个月没见了，自从去年第一场雪后，也就是12.29那天后，期间经过了我生病，他也很担心，我一直想等耳朵完全好再告诉他，但是那样的时刻恐怕不会到来了。细细想来，每次都是他主动联系我，虽然自高中开始，我们就是最好的朋友，无论什么事都能互相理解，但我总是有点懒，但幸好无论多久我们总能无话不谈，当然也不是每天都有事情要倒，过了一段时光总是有数不尽的话题要聊。从我的造孽的耳朵，到我五一的戳卡之事，以及我的所思所想开始，行健也表示他也体会不少，大体上跟我的想法相同，陋习是肯定的，更多的是大部分人想不清楚自己要的是什么，他也分享了一个例子，结婚用了四十万，接婚车是劳斯莱斯的家庭，但事实上并不是那么有钱，有这个钱当作婚姻基金多好呢，他拓宽地指出现代社会，不仅仅是结婚的形式饱受诟病，就连结婚这件事本身也慢慢开始变味了，由于社会意识社会需求，个人认知，社交媒体等各种复杂因素的交叠，这件事本身渐渐变得异常复杂。吐完我的苦水，突然他说道，其实是有两个好消息的，这就很神奇了，一次性两个，我才知道他其实是来通知我他的喜讯的，一来是他考上西浦的研究生了，也有了新的非常好的女友，关于西浦申请的事情没有聊很多，因为这件事有很大原因是因为女友，从另外两个强有力的竞争对手，富二代加外科医生中胜出到需要提升自身各方面社会地位才能够上上一代的要求等等。这都是最近的消息，第一时间与我分享，真的是很开心，不过言也在，只能暂时聊到这里，总归是互相认识了一下，依然是在公交站的离别，依稀记得上次在这里还是大雪纷飞的那夜。
-12号，组会日。我感觉有些失忆，更多的细节恐怕要在这里[21.5.12-13](https://github.com/ExcaliburEX/KeMo#2151213)。今夜又是麦当劳的夜晚。</font>
+12号，组会日。我感觉有些失忆，更多的细节恐怕要在这里<a href="https://github.com/ExcaliburEX/KeMo#2151213" target="_blank" rel="noopener noreferrer">21.5.12-13</a>。今夜又是麦当劳的夜晚。</font>
 
 ## 2021.5.11
 
@@ -5110,7 +5110,7 @@ https://github.com/user-attachments/assets/e2d0995d-c841-4755-8486-611cb203b16e
 
 ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛
 <font face="Noto Serif SC">&emsp;&emsp;让我想想......啊~啊，最近特别懈怠呢，不想看东西，不想思考，有时甚至连她都忘记想了，迷失在一种停滞的思考中，不再向前走，你能意识到，但却不知道何时停止了，你也看不到阻挡你的东西是什么，是微小到压根看不见亦或是过于庞大，你甚至以为它是环境的一部分。记忆中，8.15周六与小雨小静一起打了场球，蒸桑拿般的东区综合馆，稍微有点力不从心呢。8.16断断续续看着小说，不知道怎么的，又跑到了苏州中心，吃了顿尴尬到极致的“胖格俩”呢，一个劲地怂恿别人过来一起吃，席中又不敢说话，众人只默默地吃，我跟着攀一句想缓解下尴尬，又会被当做不良企图，挺难的，说实话，老马闷声发大财的本领也还是挺强的，不过确实这些事也没必要跟八卦的舍友讲。有小治在，小静静就会做出一些不合常理的消费，这恐怕是个定理吧。一件衬衫598，就像nana说的“换件衣服，换个人生”，真的起到那个效果，能泡个妹什么的，确实也值了吧。
-离开时，下扶梯去地铁的那个拐角，我终于意识到一些事情了。两个月前，我在这里跟大黄相拥而别，竟不知，这却是这一生最后一次相见，最后一次拥抱，却也是第一次。8.15日晚10点，大黄离世。这是8.16清晨，我在pyq看到的，因为他根本就没有pyq，这是第一条，是他母亲代发的讣告，我再看到小倩发的悼念的文章，我想这恐怕就是事实了，我一时间脑海中回想着两个月前的那顿饭，那场时隔6年的一顿饭，我还做了记录：[20.5.13~6.5](https://github.com/ExcaliburEX/Daily-Plan-In-Graduate-Life#2051365)。那时种种还历历在目，他看起来虽然很迷茫，但他还想去挽回，还想去追寻一些东西，可两个月后何竟如此，我从来没想过身边的同学竟离开了人世，就那种一瞬间以后聚在一起聊着自己这些年的往事的那些幻想全都消散，再也看到不到他成熟的模样，饱经风霜的模样，熠熠生彩的模样，他的时间定格在了这一瞬间，因为他在我们面前总是像个未成年的小孩，需要我们所有人去照顾，偶尔会搞个恶作剧，但大家知道他心理一直有创伤，总是一个人模仿着动漫人物，自言自语，有时看起来很快乐，仔细观察就会发现，他其实一直活在自己忧郁的世界中。那天他一直靠在我肩膀上，我能感受到他的精神此时是需要依靠的，需要人去开导，我想去倾听去交流，但我知道我终究是无法做到的，我也很庆幸，6年没见，他还是觉得我是个值得信任的人，可我没想到他竟选择如此方式，草草了结，他的人生竟在这样的方式中戛然而止。我们班，确实，永远无法聚齐了。突然觉得此刻好不真实，原来是这种感觉，原来那些古往今来看了无数遍的文字，原来描述的是这种感觉。我不知该怎么形容，但我知道就是这感觉了，班级里群通知了一下，许是大黄跟很多人不相熟吧，我们此刻也不敢联系他的父母，想说我们能做什么，我们只希望他们能公布葬礼的时间，大家一起去送他最后一程。小倩头一天在睡梦中警醒，翻看pyq就知道大事不好，过了一天凌晨还是惊醒，我想这对他打击太大了，每年一起看dota的岁月回不去了，一个9点还在打游戏的人，10点就离世了，他到现在还是无法理解，我也同样。如果这两个月我们一直在跟他保持联系，结果会不会不一样呢。</font>
+离开时，下扶梯去地铁的那个拐角，我终于意识到一些事情了。两个月前，我在这里跟大黄相拥而别，竟不知，这却是这一生最后一次相见，最后一次拥抱，却也是第一次。8.15日晚10点，大黄离世。这是8.16清晨，我在pyq看到的，因为他根本就没有pyq，这是第一条，是他母亲代发的讣告，我再看到小倩发的悼念的文章，我想这恐怕就是事实了，我一时间脑海中回想着两个月前的那顿饭，那场时隔6年的一顿饭，我还做了记录：<a href="https://github.com/ExcaliburEX/Daily-Plan-In-Graduate-Life#2051365" target="_blank" rel="noopener noreferrer">20.5.13~6.5</a>。那时种种还历历在目，他看起来虽然很迷茫，但他还想去挽回，还想去追寻一些东西，可两个月后何竟如此，我从来没想过身边的同学竟离开了人世，就那种一瞬间以后聚在一起聊着自己这些年的往事的那些幻想全都消散，再也看到不到他成熟的模样，饱经风霜的模样，熠熠生彩的模样，他的时间定格在了这一瞬间，因为他在我们面前总是像个未成年的小孩，需要我们所有人去照顾，偶尔会搞个恶作剧，但大家知道他心理一直有创伤，总是一个人模仿着动漫人物，自言自语，有时看起来很快乐，仔细观察就会发现，他其实一直活在自己忧郁的世界中。那天他一直靠在我肩膀上，我能感受到他的精神此时是需要依靠的，需要人去开导，我想去倾听去交流，但我知道我终究是无法做到的，我也很庆幸，6年没见，他还是觉得我是个值得信任的人，可我没想到他竟选择如此方式，草草了结，他的人生竟在这样的方式中戛然而止。我们班，确实，永远无法聚齐了。突然觉得此刻好不真实，原来是这种感觉，原来那些古往今来看了无数遍的文字，原来描述的是这种感觉。我不知该怎么形容，但我知道就是这感觉了，班级里群通知了一下，许是大黄跟很多人不相熟吧，我们此刻也不敢联系他的父母，想说我们能做什么，我们只希望他们能公布葬礼的时间，大家一起去送他最后一程。小倩头一天在睡梦中警醒，翻看pyq就知道大事不好，过了一天凌晨还是惊醒，我想这对他打击太大了，每年一起看dota的岁月回不去了，一个9点还在打游戏的人，10点就离世了，他到现在还是无法理解，我也同样。如果这两个月我们一直在跟他保持联系，结果会不会不一样呢。</font>
 
 ## 2020.8.12
 
@@ -5132,13 +5132,13 @@ https://github.com/user-attachments/assets/e2d0995d-c841-4755-8486-611cb203b16e
 
 <font face="Noto Serif SC">8.2号，数不清这一天拍了多少张照片了，在星空艺术馆整整待了一天......感觉还是很烦躁的，诺大的上��，真的没地方去了吗？夜晚的南京路有了加长加宽版观前街的味道，少了小q的夜游外滩有些许失落，不过我们还是在各种自拍拍人中，忘记了一切，尽情陶醉，旁若无人。
 她没回我信息，这就是最近的故事吧。</font>
-<a href="https://sm.ms/image/JvTf91SUECnMiXN" target="_blank"><img src="https://i.loli.net/2020/08/04/JvTf91SUECnMiXN.jpg" /></a>
-<a href="https://sm.ms/image/RwDHObIxrjSdJ35" target="_blank"><img src="https://i.loli.net/2020/08/04/RwDHObIxrjSdJ35.jpg" /></a>
-<a href="https://sm.ms/image/WgUvp3jTiXNbfxG" target="_blank"><img src="https://i.loli.net/2020/08/04/WgUvp3jTiXNbfxG.jpg" /></a>
-<a href="https://sm.ms/image/Z6OQADJfRhWYvEM" target="_blank"><img src="https://i.loli.net/2020/08/04/Z6OQADJfRhWYvEM.jpg" /></a>
-<a href="https://sm.ms/image/XgjJlpTfq9rt4DY" target="_blank"><img src="https://i.loli.net/2020/08/04/XgjJlpTfq9rt4DY.jpg" /></a>
-<a href="https://sm.ms/image/CNbApgqwhxDW3UT" target="_blank"><img src="https://i.loli.net/2020/08/04/CNbApgqwhxDW3UT.jpg" /></a>
-<a href="https://sm.ms/image/HoLOU5zipPYAKVu" target="_blank"><img src="https://i.loli.net/2020/08/04/HoLOU5zipPYAKVu.jpg" /></a>
+<a href="https://sm.ms/image/JvTf91SUECnMiXN" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/08/04/JvTf91SUECnMiXN.jpg" /></a>
+<a href="https://sm.ms/image/RwDHObIxrjSdJ35" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/08/04/RwDHObIxrjSdJ35.jpg" /></a>
+<a href="https://sm.ms/image/WgUvp3jTiXNbfxG" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/08/04/WgUvp3jTiXNbfxG.jpg" /></a>
+<a href="https://sm.ms/image/Z6OQADJfRhWYvEM" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/08/04/Z6OQADJfRhWYvEM.jpg" /></a>
+<a href="https://sm.ms/image/XgjJlpTfq9rt4DY" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/08/04/XgjJlpTfq9rt4DY.jpg" /></a>
+<a href="https://sm.ms/image/CNbApgqwhxDW3UT" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/08/04/CNbApgqwhxDW3UT.jpg" /></a>
+<a href="https://sm.ms/image/HoLOU5zipPYAKVu" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/08/04/HoLOU5zipPYAKVu.jpg" /></a>
 
 ## 2020.8.1
 
@@ -5163,10 +5163,10 @@ https://github.com/user-attachments/assets/e2d0995d-c841-4755-8486-611cb203b16e
 
 <font face="Noto Serif SC">25日，大集合追了一波BML的云LIVE，失去了去不了现场的心理不平衡感，今天奇怪的是，大家都很累，我也是，明明啥也没干。26日，李婷儿组织的密室秀就开启了集合，恐怖倒不是特别恐怖除了NPC，主要是全程都很黑暗，所以这种未知令人不安，没有完成有些遗憾，但是最后听完解说之后，只能说一句，幸好没通关。当然在那场黑暗中，有个女孩一直站着没动，我就也一直等她动，导致她的人影一直不动，我就一直站在原地，我怕往前走撞到她。当后来有些光影时，她说你吓到了我了，你为什么一直不动啊！我说，我怕撞到你啊，还有鬼再来怎么办呢！后来就是一下午的大型狼人杀，连续6把狼人，我这运气没谁了，导致后来我只要一笑，他们就猜出来我是谁了，“他笑的像朵花一样”，还是那个女孩。
 回来后，老板跟我和yq开始讨论读博与上市实现财务自由的事情，那些有我当然开心，没有我也不去奢望，老板很善良，但我只想发篇论文而已。小治，静静我们叁，后来又聊到了后半夜，感情，论文，项目，到处都是坑，一个太累没有未来，一个太难没有结果。也许我们唯一可以称到的点就是，站在2020看2010，ML是一个新起之秀，引领者未来十年的科技巨变，那么站在2030看2020，我们恐怕可以攥紧这张可以登上这辆即将全速前进的列车的车票，至于我们是否会被中途踢下车，还是上错了车，都已经不重要，至少，我们不会在2020去做2010已经做完的事了。</font>
-<a href="https://sm.ms/image/a5GgTQ1Fue7yPUV" target="_blank"><img src="https://i.loli.net/2020/07/27/a5GgTQ1Fue7yPUV.jpg" /></a>
-<a href="https://sm.ms/image/L6s3oKQR8NEBgZY" target="_blank"><img src="https://i.loli.net/2020/07/27/L6s3oKQR8NEBgZY.jpg" /></a>
-<a href="https://sm.ms/image/LZtvJKHeu2xUOkE" target="_blank"><img src="https://i.loli.net/2020/07/27/LZtvJKHeu2xUOkE.jpg" /></a>
-<a href="https://sm.ms/image/oLz1mQye9JtvcV5" target="_blank"><img src="https://i.loli.net/2020/07/27/oLz1mQye9JtvcV5.jpg" /></a>
+<a href="https://sm.ms/image/a5GgTQ1Fue7yPUV" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/07/27/a5GgTQ1Fue7yPUV.jpg" /></a>
+<a href="https://sm.ms/image/L6s3oKQR8NEBgZY" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/07/27/L6s3oKQR8NEBgZY.jpg" /></a>
+<a href="https://sm.ms/image/LZtvJKHeu2xUOkE" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/07/27/LZtvJKHeu2xUOkE.jpg" /></a>
+<a href="https://sm.ms/image/oLz1mQye9JtvcV5" target="_blank" rel="noopener noreferrer"><img src="https://i.loli.net/2020/07/27/oLz1mQye9JtvcV5.jpg" /></a>
 
 ## 2020.7.22
 
@@ -5543,7 +5543,7 @@ Miraitowa   永远期待着明亮的未来
 
 ## 2020.4.30
 
-<font face="Noto Serif SC"> &emsp;&emsp;这段时间杂事不少，都写在了[kemo_4.20~4.30](https://github.com/ExcaliburEX/KeMo#20420430)。新发现是，大葱原来长这个样子：</font>
+<font face="Noto Serif SC"> &emsp;&emsp;这段时间杂事不少，都写在了<a href="https://github.com/ExcaliburEX/KeMo#20420430" target="_blank" rel="noopener noreferrer">kemo_4.20~4.30</a>。新发现是，大葱原来长这个样子：</font>
 <img src = "https://blog-1259799643.cos.ap-shanghai.myqcloud.com/2020-05-01-%E5%A4%A7%E8%91%B1.jpg"/>
 - 1️⃣&emsp;健身
 <img src = "https://blog-1259799643.cos.ap-shanghai.myqcloud.com/2020-04-25-%E8%B7%91%E6%AD%A5.jpg" width = "400"/><img src = "https://blog-1259799643.cos.ap-shanghai.myqcloud.com/2020-04-28-%E8%B7%91%E6%AD%A5.jpg" width = "400"/>
@@ -5580,7 +5580,7 @@ NY也在不久前放弃了那段感情，虽然我给了很多建议，我也希
 
 ## 2020.3.29
 
-<font face="Noto Serif SC"> &emsp;&emsp;这几天的故事，很简单，我只是做了一些让自己以后又更新动力的事情、具体的故事在[这里](https://github.com/ExcaliburEX/KeMo#20322329)。我一直在想如何让自己的记录更加的漂亮，想着当我经年累月地记录生活，这些文字，图片，视频将是一个非常庞大的体量，如何将其组织好存放在一个安稳的地方，是一个很大的问题。每天我都在思考，每一刻我都在构思一个架构可以将这些信息可以瞻前顾后地索引起来。很明显我已经在`Github`和[柯摩的blog](http://kemo.xyz)上，暂时已经组织好了这样一个人生工程。
+<font face="Noto Serif SC"> &emsp;&emsp;这几天的故事，很简单，我只是做了一些让自己以后又更新动力的事情、具体的故事在<a href="https://github.com/ExcaliburEX/KeMo#20322329" target="_blank" rel="noopener noreferrer">这里</a>。我一直在想如何让自己的记录更加的漂亮，想着当我经年累月地记录生活，这些文字，图片，视频将是一个非常庞大的体量，如何将其组织好存放在一个安稳的地方，是一个很大的问题。每天我都在思考，每一刻我都在构思一个架构可以将这些信息可以瞻前顾后地索引起来。很明显我已经在`Github`和<a href="http://kemo.xyz" target="_blank" rel="noopener noreferrer">柯摩的blog</a>上，暂时已经组织好了这样一个人生工程。
 &emsp;&emsp;但是，形式终究是其次的，思想，精神，灵魂，心流，行为，影响，内容是主要的，是重要的，是超越一切的，这，是我日后应该思考的了。</font>
 
 ## 2020.3.20
@@ -5601,7 +5601,7 @@ NY也在不久前放弃了那段感情，虽然我给了很多建议，我也希
 
 ## 2020.3.15
 
-<font face="Noto Serif SC"> &emsp;&emsp;昨天看了[泛式](https://live.bilibili.com/33989)的直播，一开始关注他只是因为他解说动漫的角度确实挺有趣，对于新番的介绍也很全面。后来发现偶尔也会炫富什么的，其实也只是真实分享自己的生活。直播说的几点，值得记录一下，虽然他不是一个做直播的人，也不是精心准备的话，也正因为如此，才会引起我的注意。其一，一个人如果不在乎别人的看法是绝对不会再网络上输出视频，文字亦或是音乐，分享的本质是希望得到认同，所以很多人为什么会因为99个人夸赞，1个人的侮辱，而对其恨之入骨，揪着这个人满大街甩，别人即使劝说「不要理会那‘个别人’的感受」也于事无补，因为人的社交思维无法承受这么大量的虚拟互动的点触，因为需要认同所以在意，确实是这样简单的道理。其二，关于怀旧的问题，同样我们都是怀旧的人，所以这点让我倍感亲切，因为身边会怀旧的人太少了：会时长点进QQ空间的相册一看就是半天，看每张照片的笑脸，回想当初拍这张照片的时候，是怎样一番景象(因为知道自己会怀旧，所以拍很多身边人的照片，会把这些毫无遗漏的放在QQ空间的相册里，也不在乎看的人是网友还是现实的朋友，所以有人会说我QQ空间没照片，这大概就是有这样的情况在里面吧，因为不会怀旧，所以没照片，很畅通)；也不会去记日记；也不会去记录身边那些最容易忽略的细节。可以与时代人物一起谈笑风生，也可以和市井小民聊鸡毛蒜皮，可以品味鲍鱼燕窝，也可以咽下粗茶淡饭，可以惊叹喜马拉雅山脉的雪被，也可以为身边的一花一草驻足赋诗。
+<font face="Noto Serif SC"> &emsp;&emsp;昨天看了<a href="https://live.bilibili.com/33989" target="_blank" rel="noopener noreferrer">泛式</a>的直播，一开始关注他只是因为他解说动漫的角度确实挺有趣，对于新番的介绍也很全面。后来发现偶尔也会炫富什么的，其实也只是真实分享自己的生活。直播说的几点，值得记录一下，虽然他不是一个做直播的人，也不是精心准备的话，也正因为如此，才会引起我的注意。其一，一个人如果不在乎别人的看法是绝对不会再网络上输出视频，文字亦或是音乐，分享的本质是希望得到认同，所以很多人为什么会因为99个人夸赞，1个人的侮辱，而对其恨之入骨，揪着这个人满大街甩，别人即使劝说「不要理会那‘个别人’的感受」也于事无补，因为人的社交思维无法承受这么大量的虚拟互动的点触，因为需要认同所以在意，确实是这样简单的道理。其二，关于怀旧的问题，同样我们都是怀旧的人，所以这点让我倍感亲切，因为身边会怀旧的人太少了：会时长点进QQ空间的相册一看就是半天，看每张照片的笑脸，回想当初拍这张照片的时候，是怎样一番景象(因为知道自己会怀旧，所以拍很多身边人的照片，会把这些毫无遗漏的放在QQ空间的相册里，也不在乎看的人是网友还是现实的朋友，所以有人会说我QQ空间没照片，这大概就是有这样的情况在里面吧，因为不会怀旧，所以没照片，很畅通)；也不会去记日记；也不会去记录身边那些最容易忽略的细节。可以与时代人物一起谈笑风生，也可以和市井小民聊鸡毛蒜皮，可以品味鲍鱼燕窝，也可以咽下粗茶淡饭，可以惊叹喜马拉雅山脉的雪被，也可以为身边的一花一草驻足赋诗。
 好像渐渐偏离了主题，但是那些感受确实都很真实，也提到了身边的女性朋友都是属于会跟男生谈天说地，没有微尴的，没有传统意义上的女性朋友，其实也正常，因为她们中大部分人只会跟同性交流，所以他的感受其实是当代大部分男性的感受吧，毕竟无论男女我们的爱好都一样：异性。
 当然还有一点，以前也会这样想，就是当你周围的人所追求的娱乐品味与你不在个层次的时候，就像你阅读着各个时代大师的杰作，脑海中交叠着各个时空的思想与精神时，耳边却听到室友的韩剧亦或是抖音声时，表面上什么也不会表露，内心却有一种隐隐的自豪与轻蔑。有一个回答是这样的，无论是什么样的获取，本质上都是消费的一环，没错，再怎么高雅与脱世，再怎么荡涤灵魂与精神，你并没有给这个世界生产什么高价值高营养的东西。所以这种感觉其实一文不值，只有将其体系化，逻辑化地，并稳定地输出他们，你所拥有的自豪与关怀才有意义。</font>
 
@@ -5984,7 +5984,7 @@ NY也在不久前放弃了那段感情，虽然我给了很多建议，我也希
 
 ## 2019.10.24
 
-**<font face="Noto Serif SC">写了篇文章大体就是之前写的日记，关于哭泣，关于情绪表达，关于如何宽慰自我。🅱️[B站](https://www.bilibili.com/read/cv3828869)，💤[知乎](https://zhuanlan.zhihu.com/p/88249120)，🍷[微博](https://weibo.com/ttarticle/p/show?id=2309404430881858125913#_0)。。。</font>**
+**<font face="Noto Serif SC">写了篇文章大体就是之前写的日记，关于哭泣，关于情绪表达，关于如何宽慰自我。🅱️<a href="https://www.bilibili.com/read/cv3828869" target="_blank" rel="noopener noreferrer">B站</a>，💤<a href="https://zhuanlan.zhihu.com/p/88249120" target="_blank" rel="noopener noreferrer">知乎</a>，🍷<a href="https://weibo.com/ttarticle/p/show?id=2309404430881858125913#_0" target="_blank" rel="noopener noreferrer">微博</a>。。。</font>**
 - [x] <font face="Noto Serif SC" color=#1E90FF>**吴恩达的视频**</font>：支持向量机
 - [x] <font face="Noto Serif SC" color=#00FF00>**pytorch**</font>：kaggle
 - [ ] <font face="Noto Serif SC" color=#8B658B>**口琴**</font>
@@ -6012,7 +6012,7 @@ NY也在不久前放弃了那段感情，虽然我给了很多建议，我也希
 
 ## 2019.10.20
 
-**<font face="Noto Serif SC">CNCC2019志愿者，当今最前沿的研究，顶尖的教授专家。三天，很充实。具体[B站动态](https://space.bilibili.com/2142109/dynamic)跟凯哥聊得很开心。周末一天的课，组合数学自嗨型，算法设计水到底。</font>**
+**<font face="Noto Serif SC">CNCC2019志愿者，当今最前沿的研究，顶尖的教授专家。三天，很充实。具体<a href="https://space.bilibili.com/2142109/dynamic" target="_blank" rel="noopener noreferrer">B站动态</a>跟凯哥聊得很开心。周末一天的课，组合数学自嗨型，算法设计水到底。</font>**
 - [x] <font face="Noto Serif SC" color=#B22222>**口琴**</font>：大概是15号，夜里独自找了角落，希望能坚持。
 
 ## 2019.10.14
@@ -6177,7 +6177,7 @@ NY也在不久前放弃了那段感情，虽然我给了很多建议，我也希
 
 - [x] <font face="Noto Serif SC" color=#1E90FF>**吴恩达的视频**</font>：多变量线性回归
 - [x] <font face="Noto Serif SC" color=#87CEFA>**西瓜书**</font>：模型评估与选择以及线性模型(:sleeping:大概看完了:no_mouth::mask:)
-- [x] <font face="Noto Serif SC" color=#1E90FF>**博客**</font>:更新了第一篇文章:grinning::grinning::grinning:，[CSDN](https://blog.csdn.net/ExcaliburUlimited/article/details/101473956),[知乎专栏](https://zhuanlan.zhihu.com/p/84532304)
+- [x] <font face="Noto Serif SC" color=#1E90FF>**博客**</font>:更新了第一篇文章:grinning::grinning::grinning:，<a href="https://blog.csdn.net/ExcaliburUlimited/article/details/101473956" target="_blank" rel="noopener noreferrer">CSDN</a>,<a href="https://zhuanlan.zhihu.com/p/84532304" target="_blank" rel="noopener noreferrer">知乎专栏</a>
 - [ ] <font face="Noto Serif SC" color=#00FF00>**pytorch**</font>：还一点没看呢:weary:
 - [ ] <font face="Noto Serif SC" color=#66CDAA>**LeetCode**</font>：还没开始刷:joy:
 - [ ] <font face="Noto Serif SC" color=#8B658B>**日语**</font>：至今才看到第三章:dizzy_face:
