@@ -20,7 +20,7 @@
 [![日记篇数](https://img.shields.io/badge/%E6%97%A5%E8%AE%B0%E7%AF%87%E6%95%B0-855-2ea44f)](#-日记存档)
 [![文字](https://img.shields.io/badge/%E6%96%87%E5%AD%97-180%2C330%20%E5%AD%97-0a8bbd)](#-日记存档)
 [![配图](https://img.shields.io/badge/%E9%85%8D%E5%9B%BE-279-8250df)](#-日记存档)
-[![提交](https://img.shields.io/badge/%E6%8F%90%E4%BA%A4-105-2f80ed?logo=git&logoColor=white)](https://github.com/ExcaliburEX/Spell/commits/main)
+[![提交](https://img.shields.io/badge/%E6%8F%90%E4%BA%A4-106-2f80ed?logo=git&logoColor=white)](https://github.com/ExcaliburEX/Spell/commits/main)
 [![同步方式](https://img.shields.io/badge/%E5%90%8C%E6%AD%A5-flomo%20%23%E5%87%9D%E5%9B%BA%E7%9A%84%E7%9C%9F%E5%BF%83-00b41b)](#-同步方式)
 [![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-Personal%20%C2%B7%20%E4%BB%85%E4%BD%9C%E8%AE%B0%E5%BD%95-A42E2B)](#-许可证)
 
@@ -31,7 +31,7 @@
 <p align="center">
   <b>作者名片</b> · <a href="https://github.com/ExcaliburEX">@ExcaliburEX</a> · <a href="https://kemo.xyz">kemo.xyz</a>
   <br>
-  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg?v=10"><img src="docs/images/profile/card-light.svg?v=10" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
+  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg?v=11"><img src="docs/images/profile/card-light.svg?v=11" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
 </p>
 
 [特性](#-特性) · [目录](#-目录) · [同步方式](#-同步方式) · [日记存档](#-日记存档) · [关于](#-关于)
