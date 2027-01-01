@@ -16,11 +16,11 @@
 <br>
 <a href="https://kemo-twelve-years.app.workbuddy.host/?sharecode=LBRUXF4N6K" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/website/profile-dark.svg"><img src="docs/images/website/profile-light.svg" alt="柯摩用户画像：十二年的性格与关系星图"></picture></a>
 
-[![最新记录](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E8%AE%B0%E5%BD%95-2026.12.27-4cc2ff?logo=github&logoColor=white)](https://github.com/ExcaliburEX/Spell/blob/main/README.md)
-[![日记篇数](https://img.shields.io/badge/%E6%97%A5%E8%AE%B0%E7%AF%87%E6%95%B0-855-2ea44f)](#-日记存档)
-[![文字](https://img.shields.io/badge/%E6%96%87%E5%AD%97-180%2C330%20%E5%AD%97-0a8bbd)](#-日记存档)
-[![配图](https://img.shields.io/badge/%E9%85%8D%E5%9B%BE-279-8250df)](#-日记存档)
-[![提交](https://img.shields.io/badge/%E6%8F%90%E4%BA%A4-106-2f80ed?logo=git&logoColor=white)](https://github.com/ExcaliburEX/Spell/commits/main)
+[![最新记录](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E8%AE%B0%E5%BD%95-2026.12.31-4cc2ff?logo=github&logoColor=white)](https://github.com/ExcaliburEX/Spell/blob/main/README.md)
+[![日记篇数](https://img.shields.io/badge/%E6%97%A5%E8%AE%B0%E7%AF%87%E6%95%B0-856-2ea44f)](#-日记存档)
+[![文字](https://img.shields.io/badge/%E6%96%87%E5%AD%97-180%2C427%20%E5%AD%97-0a8bbd)](#-日记存档)
+[![配图](https://img.shields.io/badge/%E9%85%8D%E5%9B%BE-282-8250df)](#-日记存档)
+[![提交](https://img.shields.io/badge/%E6%8F%90%E4%BA%A4-107-2f80ed?logo=git&logoColor=white)](https://github.com/ExcaliburEX/Spell/commits/main)
 [![同步方式](https://img.shields.io/badge/%E5%90%8C%E6%AD%A5-flomo%20%23%E5%87%9D%E5%9B%BA%E7%9A%84%E7%9C%9F%E5%BF%83-00b41b)](#-同步方式)
 [![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-Personal%20%C2%B7%20%E4%BB%85%E4%BD%9C%E8%AE%B0%E5%BD%95-A42E2B)](#-许可证)
 
@@ -31,7 +31,7 @@
 <p align="center">
   <b>作者名片</b> · <a href="https://github.com/ExcaliburEX">@ExcaliburEX</a> · <a href="https://kemo.xyz">kemo.xyz</a>
   <br>
-  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg?v=11"><img src="docs/images/profile/card-light.svg?v=11" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
+  <a href="https://github.com/ExcaliburEX"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/profile/card-dark.svg?v=12"><img src="docs/images/profile/card-light.svg?v=12" width="720" alt="作者名片：柯摩 ExcaliburEX"></picture></a>
 </p>
 
 [特性](#-特性) · [目录](#-目录) · [同步方式](#-同步方式) · [日记存档](#-日记存档) · [关于](#-关于)
@@ -68,10 +68,10 @@ Spell 是一本从 2014 年 3 月 12 日写下的早年日记开始、一直更�
 <table>
 <tr>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/flomo-dark.svg?v=2"><img src="docs/images/features/flomo-light.svg?v=2" width="390" alt="在 flomo 选中最新一条 #凝固的真心 日记，点击同步后自动转写进 README.md 并 git commit"></picture><br><b>flomo 同步</b>：以 `#凝固的真心` 为唯一入口，读取最新日记，转写为 GitHub Markdown 并自动提交，保持时间顺序与配图完整。</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/archive-dark.svg?v=2"><img src="docs/images/features/archive-light.svg?v=2" width="390" alt="时间轴点击 2025 / 2026 年份，热力图高亮并切换年度统计与月度书写趋势曲线"></picture><br><b>十二年时光轴</b>：2014–2026 共 855 篇日记、180,330 字按年份倒序排列，从「再回首」到 flomo 日更，打开一个文件就能从头读到今天。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/archive-dark.svg?v=2"><img src="docs/images/features/archive-light.svg?v=2" width="390" alt="时间轴点击 2025 / 2026 年份，热力图高亮并切换年度统计与月度书写趋势曲线"></picture><br><b>十二年时光轴</b>：2014–2026 共 856 篇日记、180,427 字按年份倒序排列，从「再回首」到 flomo 日更，打开一个文件就能从头读到今天。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/gallery-dark.svg?v=2"><img src="docs/images/features/gallery-light.svg?v=2" width="390" alt="点击空位上传配图，进度条走完后自动生成图床链接并插入日记正文"></picture><br><b>图文并茂</b>：279 张旅行、街景与日常照片以图床与图源链接呈现，正文直接以图链展示，不再占用仓库二进制体积。</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/gallery-dark.svg?v=2"><img src="docs/images/features/gallery-light.svg?v=2" width="390" alt="点击空位上传配图，进度条走完后自动生成图床链接并插入日记正文"></picture><br><b>图文并茂</b>：282 张旅行、街景与日常照片以图床与图源链接呈现，正文直接以图链展示，不再占用仓库二进制体积。</td>
 <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/quotes-dark.svg?v=2"><img src="docs/images/features/quotes-light.svg?v=2" width="390" alt="在绝句.md 摘录卡片中点击换一句，引文切换、计数器更新，再点击复制摘录"></picture><br><b>绝句摘录</b>：[绝句.md](绝句.md) 单独收拢诗句、歌词与书评摘抄，在日记之外留一页安静的引文。</td>
 </tr>
 <tr>
@@ -196,10 +196,20 @@ README.md 日记存档 ← git commit & push
 以下为 2014 年至今的完整原文，内容一字未改，默认展开，可点击右上角折叠。
 
 <details open>
-<summary>展开 2014–2026 全量日记（855 篇 · 180,330 字 · 279 张配图 · 6,468 行 · 含再回首 331 篇）</summary>
+<summary>展开 2014–2026 全量日记（856 篇 · 180,427 字 · 282 张配图 · 6,478 行 · 含再回首 331 篇）</summary>
 
 
 # 2026
+## 2026.12.31
+
+2026 一天 ，没什么好总结的，想说的今年一天一天都说完了。今天行健说他找到意义了（我瞬间懂了，那个她）。晚上我们与舍友们每年传统艺能，哪也没去，在家看张局的监控，看监控的人们在表演一场跨年艺术。
+
+![374757c8291bd96df205f1959a3697ba.png](https://raw.githubusercontent.com/ExcaliburEX/Spell/main/docs/images/diary/2026.12.31/2026-12-31-1.jpg)
+
+![7650d615cb58590e1004902a27cc818a.png](https://raw.githubusercontent.com/ExcaliburEX/Spell/main/docs/images/diary/2026.12.31/2026-12-31-2.jpg)
+
+![03597f2765284d4d169e3ef8aabf8605.png](https://raw.githubusercontent.com/ExcaliburEX/Spell/main/docs/images/diary/2026.12.31/2026-12-31-3.png)
+
 ## 2026.12.27
 
 周末。普通的一天。大太阳天！周日现在是日常睡不着，8点就起床了。上午玩workbuddy，抄袭了argus的readme复刻到了我的网站，以前要花几周学习的readme炫酷样式，现在只要我看到了，那就是我的了，头一次知道svg也能生成gifg，AI时代还真就是你要知道你不知道什么更重要。下午让WB花了5小时在小程序不断的轮询截图母亲三年所有的检验报告，晚上生成一了一份带有所有数据的详尽的关于母亲身体病况健康数据分析预测平台，可以说它比任何人都要了解母亲的身体状况，包括她的主治医生。也便于我理解。同一时期我在外面与四妹看了明年四月准备举办婚礼的场地，包括金鸡湖游轮，悦山府。我们一致认为游轮是最佳解决方案，经历了无数的草坪婚礼的失望，我们看来寻找到了最佳解。在狂风中，凑了一下全中国苏州首家沃尔玛社区店，然后根本进不去。然后就去点了一下我脸上的1-2-3个痣，至于右脸上面那个最大的我已经恨之入骨，2027第一天去向它告别！回去路上随手买了个创可贴给它贴上！回来夜生活，我选择继续用WB搞创作。

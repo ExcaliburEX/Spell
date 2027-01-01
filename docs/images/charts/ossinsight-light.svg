@@ -3,7 +3,7 @@
 <circle cx="28" cy="28" r="10" fill="#0a8bbd" fill-opacity=".16"/>
 <path d="M28 22l1.8 3.8 4.2.6-3 3 .7 4.2-3.7-2-3.7 2 .7-4.2-3-3 4.2-.6Z" fill="#0a8bbd"/>
 <text x="48" y="26" class="t" font-size="13" font-weight="700" fill="#1f2328">Active Contributors of ExcaliburEX/Spell</text>
-<text x="48" y="43" class="t" font-size="10" fill="#59636e">Last 28 days — 2026 年提交活跃度 · 106 commits total</text>
+<text x="48" y="43" class="t" font-size="10" fill="#59636e">Last 28 days — 2026 年提交活跃度 · 107 commits total</text>
 <g><circle cx="595" cy="28" r="11" fill="#0a8bbd" fill-opacity=".2" stroke="#0a8bbd" stroke-opacity=".5"/><text x="595" y="32" class="t" font-size="10" font-weight="700" text-anchor="middle" fill="#0a8bbd">柯</text>
 <rect x="614" y="18" width="26" height="20" rx="5" fill="#eaeef2"/><text x="627" y="31" class="t" font-size="9" font-weight="600" text-anchor="middle" fill="#1f2328">1</text></g>
 <path d="M24 56h607" stroke="#d1d9e0"/>
